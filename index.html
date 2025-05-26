@@ -4,227 +4,430 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Proud Zanzibar Tours</title>
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- AOS Animation Library -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <!-- Slick Carousel -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="style.css">
-     <link rel="icon" href="assets/img/fav/favarite icon.png" type="image/png">
-    <!-- FontAwesome Icons -->
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
-
-<!-- Bootstrap Bundle (Includes Popper) -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
-
-
-<style>
-/* General body settings */
-body {
-  margin: 0;
-  font-family: 'Segoe UI', sans-serif;
-}
-
-/* Top bar styles */
-.top-bar {
-  background-color: #fff;
-  border-bottom: 1px solid #eee;
-}
-
-.brand h4 {
-  margin-bottom: 2px;
-  font-size: 1.25rem;
-}
-
-.brand small {
-  font-size: 0.75rem;
-  color: #999;
-}
-
-.social-icons a {
-  text-decoration: none;
-  margin-left: 15px;
-  color: #333;
-  border: 1px solid #ccc;
-  border-radius: 50%;
-  padding: 8px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  transition: all 0.3s;
-}
-
-.social-icons a:hover {
-  background-color: #f4f4f4;
-  color: #000;
-}
-
-/* Main navbar styles */
-.main-navbar {
-  background-color: #1d1c3b;
-}
-
-.main-navbar .nav {
-  display: flex;
-  padding: 0;
-  margin: 0;
-  list-style: none;
-}
-
-.main-navbar .nav-item {
-  position: relative;
-}
-
-.main-navbar .nav-link {
-  color: #fff;
-  padding: 15px 20px;
-  display: block;
-  font-weight: 500;
-  text-transform: uppercase;
-  text-decoration: none;
-}
-
-.main-navbar .nav-item.active .nav-link,
-.main-navbar .nav-link:hover {
-  background-color: #f5c039;
-  color: #000;
-}
-
-.dropdown-menu {
-  background-color: #fff;
-  border-radius: 0;
-  margin-top: 0;
-}
-
-.dropdown-menu .dropdown-item {
-  padding: 10px 20px;
-  color: #333;
-}
-
-.dropdown-menu .dropdown-item:hover {
-  background-color: #f8f9fa;
-}
-
-/* GTranslate switcher style (replaces old language dropdown) */
-.gtranslate_wrapper {
-  margin-left: 20px;
-  display: flex;
-  align-items: center;
-  padding: 10px 0;
-}
-
-.gtranslate_wrapper select {
-  background-color: #1d1c3b;
-  color: #fff;
-  border: 1px solid #fff;
-  padding: 6px 10px;
-  font-size: 0.875rem;
-  border-radius: 4px;
-}
-
-.gtranslate_wrapper select option {
-  color: #000; /* dropdown text color */
-}
-
-.gtranslate_wrapper select:focus {
-  outline: none;
-  border-color: #f5c039;
-}
-
-/* Optional: hide globe icon or float widget positioning */
-.gtranslate_wrapper .gt_float_switcher {
-  float: none !important;
-  position: relative !important;
-  right: auto !important;
-  top: auto !important;
-}
-.tour-title h5 {
-  font-size: 1rem;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-}
-
-@media (max-width: 991.98px) {
-  .tour-title {
-    margin-bottom: 10px;
-  }
-}
-
-
-</style>
-
-
-
-
+    <title>Proud Zanzibar Tours - Your Gateway to Paradise</title>
     
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Experience the beauty of Zanzibar with our premium tours and safaris. Book your unforgettable adventure today!">
+    <meta name="keywords" content="Zanzibar tours, Tanzania safaris, Stone Town tours, Safari Blue, beach tours">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/img/fav/favarite icon.png" type="image/png">
+    
+    <!-- CSS Libraries -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="main.css">
+
+    <!-- Custom Language Switcher Styles -->
+    <style>
+        /* Language Switcher Reset and Core Styles */
+        .gtranslate_wrapper,
+        .gtranslate_wrapper * {
+            box-sizing: border-box !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        /* Main Container */
+        body > .gtranslate_wrapper {
+            position: fixed !important;
+            right: 30px !important;
+            top: 180px !important;
+            z-index: 9999 !important;
+            background: rgba(29, 28, 59, 0.98) !important;
+            padding: 12px !important;
+            border-radius: 15px !important;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3) !important;
+            border: 2px solid #f5c039 !important;
+            min-width: 120px !important;
+            opacity: 0.95 !important;
+            transition: all 0.3s ease !important;
+            backdrop-filter: blur(10px) !important;
+        }
+
+        body > .gtranslate_wrapper:hover {
+            opacity: 1 !important;
+            transform: translateY(-2px) !important;
+            box-shadow: 0 6px 25px rgba(0, 0, 0, 0.4) !important;
+        }
+
+        /* Switcher Container */
+        body > .gtranslate_wrapper .gt_float_switcher {
+            opacity: 1 !important;
+            transition: all 0.3s ease !important;
+            border-radius: 12px !important;
+            overflow: hidden !important;
+            background: transparent !important;
+            min-width: 100px !important;
+            padding: 5px !important;
+            display: flex !important;
+            flex-direction: column !important;
+            gap: 5px !important;
+        }
+
+        /* Language Items */
+        body > .gtranslate_wrapper .gt_float_switcher .gt_selected,
+        body > .gtranslate_wrapper .gt_float_switcher .gt_option {
+            display: flex !important;
+            align-items: center !important;
+            padding: 5px !important;
+            border-radius: 8px !important;
+            cursor: pointer !important;
+            transition: all 0.2s ease !important;
+        }
+
+        /* Selected Language */
+        body > .gtranslate_wrapper .gt_float_switcher .gt_selected {
+            background: rgba(245, 192, 57, 0.2) !important;
+        }
+
+        /* Language Options */
+        body > .gtranslate_wrapper .gt_float_switcher .gt_option:hover {
+            background: rgba(245, 192, 57, 0.1) !important;
+        }
+
+        /* Flag Images */
+        body > .gtranslate_wrapper .gt_float_switcher img {
+            width: 24px !important;
+            height: 24px !important;
+            border-radius: 50% !important;
+            margin: 4px !important;
+            border: 2px solid rgba(245, 192, 57, 0.3) !important;
+            transition: all 0.3s ease !important;
+            object-fit: cover !important;
+        }
+
+        body > .gtranslate_wrapper .gt_float_switcher img:hover {
+            transform: scale(1.1) !important;
+            border-color: #f5c039 !important;
+        }
+
+        /* Mobile Styles */
+        @media (max-width: 991.98px) {
+            body > .gtranslate_wrapper {
+                top: auto !important;
+                bottom: 120px !important;
+                right: 20px !important;
+                transform: scale(0.9) !important;
+                padding: 10px !important;
+            }
+
+            body > .gtranslate_wrapper .gt_float_switcher img {
+                width: 20px !important;
+                height: 20px !important;
+            }
+
+            body > .gtranslate_wrapper:hover {
+                transform: scale(0.9) translateY(-5px) !important;
+            }
+        }
+
+        /* Small Mobile Adjustments */
+        @media (max-width: 575.98px) {
+            body > .gtranslate_wrapper {
+                bottom: 100px !important;
+                right: 15px !important;
+                transform: scale(0.85) !important;
+            }
+        }
+    </style>
+
+    <!-- GTranslate Settings -->
+    <script>
+        window.gtranslateSettings = {
+            "default_language": "en",
+            "languages": ["en", "sw", "fr", "it", "es", "de", "nl", "pt", "ru", "ar"],
+            "wrapper_selector": ".gtranslate_wrapper",
+            "flag_size": 24,
+            "flag_style": "3d",
+            "float_switcher_open_direction": "bottom",
+            "switcher_horizontal_position": "right",
+            "switcher_vertical_position": "top",
+            "switcher_text_color": "#f5c039",
+            "switcher_arrow_color": "#f5c039",
+            "switcher_border_color": "#f5c039",
+            "switcher_background_color": "rgba(29, 28, 59, 0.98)",
+            "switcher_background_shadow_color": "rgba(29, 28, 59, 0.98)",
+            "switcher_background_hover_color": "#2f2e5a",
+            "dropdown_text_color": "#f5c039",
+            "dropdown_hover_color": "#2f2e5a",
+            "dropdown_background_color": "rgba(29, 28, 59, 0.98)"
+        };
+    </script>
+    <script src="https://cdn.gtranslate.net/widgets/latest/float.js" defer></script>
+
+    <!-- Custom Language Switcher Styles -->
+    <style>
+        /* Navigation Styles */
+        .main-navbar {
+            background: rgba(29, 28, 59, 0.98);
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            padding: 10px 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar-brand {
+            color: #f5c039 !important;
+            font-weight: 600;
+            font-size: 1.4rem;
+            padding: 0;
+            margin-right: 20px;
+            white-space: nowrap;
+        }
+
+        .nav-logo {
+            width: 35px;
+            height: auto;
+            transition: transform 0.3s ease;
+        }
+
+        .navbar-toggler {
+            border: none;
+            padding: 0;
+            width: 30px;
+            height: 30px;
+            position: relative;
+            margin-left: 10px;
+            background: transparent !important;
+        }
+
+        .navbar-toggler:focus {
+            box-shadow: none;
+            outline: none;
+        }
+
+        .toggler-icon {
+            display: block;
+            position: absolute;
+            height: 2px;
+            width: 100%;
+            background: #f5c039;
+            border-radius: 1px;
+            opacity: 1;
+            transition: .25s ease-in-out;
+        }
+
+        .top-bar {
+            margin-top: 0;
+            transform: rotate(0);
+        }
+
+        .middle-bar {
+            margin-top: 8px;
+            opacity: 1;
+        }
+
+        .bottom-bar {
+            margin-top: 16px;
+            transform: rotate(0);
+        }
+
+        .navbar-toggler.collapsed .top-bar {
+            margin-top: 0px;
+            transform: rotate(0);
+        }
+
+        .navbar-toggler.collapsed .middle-bar {
+            opacity: 1;
+            margin-top: 8px;
+        }
+
+        .navbar-toggler.collapsed .bottom-bar {
+            margin-top: 16px;
+            transform: rotate(0);
+        }
+
+        .navbar-toggler:not(.collapsed) .top-bar {
+            margin-top: 8px;
+            transform: rotate(45deg);
+        }
+
+        .navbar-toggler:not(.collapsed) .middle-bar {
+            opacity: 0;
+        }
+
+        .navbar-toggler:not(.collapsed) .bottom-bar {
+            margin-top: 8px;
+            transform: rotate(-45deg);
+        }
+
+        .nav-link {
+            color: #fff !important;
+            font-weight: 500;
+            padding: 8px 16px !important;
+            transition: all 0.3s ease;
+            position: relative;
+            font-size: 1rem;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: #f5c039 !important;
+        }
+
+        .dropdown-menu {
+            background: rgba(29, 28, 59, 0.98);
+            border: 1px solid rgba(245, 192, 57, 0.1);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            padding: 8px 0;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        .dropdown-item {
+            color: #fff;
+            padding: 8px 20px;
+            transition: all 0.3s ease;
+        }
+
+        .dropdown-item:hover {
+            background: rgba(245, 192, 57, 0.1);
+            color: #f5c039;
+        }
+
+        /* Mobile Styles */
+        @media (max-width: 991.98px) {
+            .navbar-brand {
+                font-size: 1.2rem;
+                max-width: calc(100% - 50px);
+            }
+
+            .nav-logo {
+                width: 30px;
+            }
+
+            .navbar-collapse {
+                background: rgba(29, 28, 59, 0.98);
+                padding: 15px;
+                border-radius: 10px;
+                margin-top: 10px;
+                max-height: calc(100vh - 80px);
+                overflow-y: auto;
+            }
+
+            .nav-link {
+                padding: 10px 15px !important;
+                border-radius: 5px;
+            }
+
+            .dropdown-menu {
+                background: transparent;
+                border: none;
+                box-shadow: none;
+                padding-left: 15px;
+            }
+
+            .dropdown-item {
+                color: #fff;
+                padding: 8px 15px;
+            }
+
+            .gtranslate_wrapper {
+                top: auto !important;
+                bottom: 120px !important;
+                right: 20px !important;
+                transform: scale(0.9);
+                padding: 10px !important;
+            }
+        }
+
+        /* Small Mobile Styles */
+        @media (max-width: 575.98px) {
+            .navbar-brand {
+                font-size: 1.1rem;
+            }
+
+            .nav-logo {
+                width: 28px;
+            }
+
+            .container {
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+        }
+    </style>
 </head>
 
-<body><nav class="navbar navbar-expand-lg main-navbar py-2">
-  <div class="container">
-    <!-- Tour Title (Centered) -->
-    <div class="mx-auto text-white tour-title text-center d-lg-none">
-      <h5 class="mb-0 fw-bold">Proud Zanzibar Tours</h5>
+<body>
+    <!-- Modern Navigation -->
+    <nav class="navbar navbar-expand-lg main-navbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="assets/img/fav/favarite icon.png" alt="Logo" class="nav-logo me-2">
+                <span class="brand-text">Proud Zanzibar Tours</span>
+            </a>
+            
+            <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="toggler-icon top-bar"></span>
+                <span class="toggler-icon middle-bar"></span>
+                <span class="toggler-icon bottom-bar"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Tours</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#about">About</a></li>
+                            <li><a class="dropdown-item" href="#tours">Tours</a></li>
+                            <li><a class="dropdown-item" href="#safaris">Safaris</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="nearby-tours.html">Nearby Tours</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="price.html">Prices</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="booking.html">Book Now</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Language Switcher Section -->
+    <div class="language-switcher-section">
+        <div class="container">
+            <div class="gtranslate_wrapper"></div>
+        </div>
     </div>
 
-    <!-- Toggler Button for mobile -->
-    <button class="navbar-toggler text-white border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
-      <span class="navbar-toggler-icon">
-        <i class="fas fa-bars text-white"></i>
-      </span>
-    </button>
-
-    <!-- Navbar links and GTranslate -->
-    <div class="collapse navbar-collapse justify-content-between" id="navbarNavDropdown">
-      <ul class="navbar-nav">
-        <li class="nav-item active"><a href="#" class="nav-link">HOME</a></li>
-        <li class="nav-item dropdown">
-          <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">PAGE</a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#about">About</a></li>
-            <li><a class="dropdown-item" href="#tours">Tours</a></li>
-            <li><a class="dropdown-item" href="#safaris">Safaris</a></li>
-            <li><a class="dropdown-item" href="nearby-tours.html">Nearby Tours</a></li>
-          </ul>
-        </li>
-        <li class="nav-item"><a class="nav-link" href="#testimonials">TESTIMONIALS</a></li>
-        <li class="nav-item"><a class="nav-link" href="gallery.html">GALLERY</a></li>
-        <li class="nav-item"><a class="nav-link" href="booking.html">BOOK A TOUR</a></li>
-        <li class="nav-item"><a class="nav-link" href="#contact">CONTACT</a></li>
-        <li class="nav-item"><a class="nav-link" href="price.html">PRICE</a></li>
-      </ul>
-
-      <!-- Language Switcher -->
-     
-      <!-- Translation UI Container -->
-      <div class="gtranslate_wrapper"></div>
-    </div>
-  </div>
-</nav>
-
-
-
-
-
-    <!-- Hero Slider -->
-    <header class="hero-slider">
+    <!-- Enhanced Hero Section -->
+    <header id="home" class="hero-slider">
         <!-- Slide 1 -->
-        <div class="hero-slide active" style="background-image: url('assets/img/tour/Beaches_in_Zanzibar_8.jpg');">
+        <div class="hero-slide" style="background-image: url('assets/img/tour/zanzibar beauty.png');">
             <div class="hero-overlay"></div>
             <div class="hero-content">
-                <h1 class="hero-title">Welcome to Proud Zanzibar Tours</h1>
-                <p class="hero-subtitle">Discover the beauty of Zanzibar and Tanzania with us</p>
-                <a href="booking.html" class="btn btn-lg btn-primary hero-btn">Book Your Tour Now</a>
+                <h1 class="hero-title" data-aos="fade-up">Welcome to Paradise</h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">Discover the magic of Zanzibar with our premium tours and safaris</p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                    <a href="booking.html" class="btn btn-primary btn-lg me-3">Book Your Tour</a>
+                    <a href="#tours" class="btn btn-outline-light btn-lg">Explore Tours</a>
+                </div>
             </div>
         </div>
         
@@ -232,30 +435,37 @@ body {
         <div class="hero-slide" style="background-image: url('assets/img/safari/safari_serengeti_balloon.jpg');">
             <div class="hero-overlay"></div>
             <div class="hero-content">
-                <h1 class="hero-title">Unforgettable Zanzibar Tours</h1>
-                <p class="hero-subtitle">Experience the magic of the Spice Island</p>
-                <a href="#tours" class="btn btn-lg btn-primary hero-btn">Explore Tours</a>
+                <h1 class="hero-title">Experience Tanzania</h1>
+                <p class="hero-subtitle">From Serengeti safaris to Zanzibar beaches</p>
+                <div class="hero-buttons">
+                    <a href="#safaris" class="btn btn-primary btn-lg me-3">View Safaris</a>
+                    <a href="gallery.html" class="btn btn-outline-light btn-lg">View Gallery</a>
+                </div>
             </div>
         </div>
         
         <!-- Slide 3 -->
-        <div class="hero-slide" style="background-image: url('assets/img/tour/st-joseph-s-cathedral.jpg');">
+        <div class="hero-slide" style="background-image: url('assets/img/tour/nakupenda_love_island.jpg');">
             <div class="hero-overlay"></div>
             <div class="hero-content">
-                <h1 class="hero-title">Amazing Tanzania Safaris</h1>
-                <p class="hero-subtitle">Witness the incredible wildlife of Tanzania</p>
-                <a href="#safaris" class="btn btn-lg btn-primary hero-btn">Discover Safaris</a>
+                <h1 class="hero-title">Cultural Heritage</h1>
+                <p class="hero-subtitle">Explore the rich history of Stone Town</p>
+                <div class="hero-buttons">
+                    <a href="#tours" class="btn btn-primary btn-lg me-3">Cultural Tours</a>
+                    <a href="#contact" class="btn btn-outline-light btn-lg">Contact Us</a>
+                </div>
             </div>
         </div>
 
-
-
-        
         <!-- Slider Controls -->
         <div class="slider-controls">
-            <div class="slider-dot active" data-slide="0"></div>
-            <div class="slider-dot" data-slide="1"></div>
-            <div class="slider-dot" data-slide="2"></div>
+            <button class="slider-arrow prev-arrow"><i class="fas fa-chevron-left"></i></button>
+            <div class="slider-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+            <button class="slider-arrow next-arrow"><i class="fas fa-chevron-right"></i></button>
         </div>
     </header>
 
@@ -285,162 +495,292 @@ body {
     <!-- Zanzibar Tours Section -->
     <section id="tours" class="py-5 bg-light">
         <div class="container">
-            <h2 class="section-title" data-aos="fade-up">Zanzibar Tours</h2>
-            <p class="text-center mb-5" data-aos="fade-up" data-aos-delay="100">Discover the beauty and culture of Zanzibar with our guided tours</p>
+            <div class="section-header text-center mb-5" data-aos="fade-up">
+                <h6 class="text-primary text-uppercase">Discover</h6>
+                <h2 class="section-title">Zanzibar Tours</h2>
+                <p class="text-muted">Experience the magic of Zanzibar with our carefully curated tours</p>
+            </div>
             
-            <div class="row">
+            <div class="row g-4">
                 <!-- Stone Town Tour -->
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="card h-100">
-                        <span class="tour-type">Cultural</span>
-                        <span class="price-tag">1-2 $135</span>
-                        <img class="card-img-top" src="assets/img/tour/Stone_Town_01.jpg">
-                        <div class="card-body">
-                            <h4 class="card-title">Stone Town Tour</h4>
-                            <p class="card-text">Walk through the UNESCO World Heritage site and explore the rich history and culture of Zanzibar.</p>
-                            <div class="card-buttons">
-                                <button class="btn btn-outline-primary" data-toggle="modal" data-target="#tourModal" data-tour="Stone Town Tour" data-price  data-toggle="modal" data-target="#tourModal" data-tour="Stone Town Tour" data-price="45">Read More</button>
-                                <a href="booking.html" class="btn btn-primary" onclick="bookTour('Stone Town Tour')">Book Now</a>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tour-card">
+                        <div class="tour-card-image">
+                            <img src="assets/img/tour/Stone_Town_01.jpg" alt="Stone Town Tour">
+                            <span class="tour-type">Cultural</span>
+                            <div class="tour-card-overlay">
+                                <a href="booking.html" class="btn btn-light">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="tour-card-body p-4">
+                            <div class="tour-card-meta">
+                                <span><i class="far fa-clock"></i> 4 hours</span>
+                                <span><i class="fas fa-user-friends"></i> Max 10</span>
+                                <span><i class="fas fa-star text-warning"></i> 4.8</span>
+                            </div>
+                            <h4>Stone Town Tour</h4>
+                            <p>Walk through the UNESCO World Heritage site and explore the rich history and culture of Zanzibar.</p>
+                            <div class="d-flex justify-content-center mt-3">
+                                <button class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#tourModal" data-tour="Stone Town Tour">View Details</button>
                             </div>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Safari Blue -->
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="card h-100">
-                        <span class="tour-type">Water</span>
-                        <span class="price-tag">1-2 $275</span>
-                        <img class="card-img-top" src="assets/img/tour/safari_blue_in_zanzibar.jpg">
-                        <div class="card-body">
-                            <h4 class="card-title">Safari Blue</h4>
-                            <p class="card-text">Experience the ultimate sea adventure with snorkeling, swimming, and a delicious seafood lunch.</p>
-                            <div class="card-buttons">
-                                <button class="btn btn-outline-primary" data-toggle="modal" data-target="#tourModal" data-tour="Safari Blue" data-price="65">Read More</button>
-                                <a href="booking.html" class="btn btn-primary" onclick="bookTour('Safari Blue')">Book Now</a>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tour-card">
+                        <div class="tour-card-image">
+                            <img src="assets/img/tour/safari_blue_in_zanzibar.jpg" alt="Safari Blue">
+                            <span class="tour-type">Water</span>
+                            <div class="tour-card-overlay">
+                                <a href="booking.html" class="btn btn-light">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="tour-card-body p-4">
+                            <div class="tour-card-meta">
+                                <span><i class="far fa-clock"></i> Full day</span>
+                                <span><i class="fas fa-user-friends"></i> Max 12</span>
+                                <span><i class="fas fa-star text-warning"></i> 4.9</span>
+                            </div>
+                            <h4>Safari Blue</h4>
+                            <p>Experience the ultimate sea adventure with snorkeling, swimming, and a delicious seafood lunch.</p>
+                            <div class="d-flex justify-content-center mt-3">
+                                <button class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#tourModal" data-tour="Safari Blue">View Details</button>
                             </div>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Prison Island -->
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="card h-100">
-                        <span class="tour-type">Wildlife</span>
-                        <span class="price-tag">1-2 $275</span>
-                        <img class="card-img-top" src="assets/img/tour/prison island tour.jpg">
-                        <div class="card-body">
-                            <h4 class="card-title">Prison Island Tour</h4>
-                            <p class="card-text">Explore the historic Prison Island and meet the giant tortoises while enjoying crystal clear waters.</p>
-                            <div class="card-buttons">
-                                <button class="btn btn-outline-primary" data-toggle="modal" data-target="#tourModal" data-tour="Prison Island Tour" data-price="50">Read More</button>
-                                <a href="booking.html" class="btn btn-primary" onclick="bookTour('Prison Island Tour')">Book Now</a>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tour-card">
+                        <div class="tour-card-image">
+                            <img src="assets/img/tour/prison island tour.jpg" alt="Prison Island">
+                            <span class="tour-type">Wildlife</span>
+                            <div class="tour-card-overlay">
+                                <a href="booking.html" class="btn btn-light">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="tour-card-body p-4">
+                            <div class="tour-card-meta">
+                                <span><i class="far fa-clock"></i> Half day</span>
+                                <span><i class="fas fa-user-friends"></i> Max 8</span>
+                                <span><i class="fas fa-star text-warning"></i> 4.7</span>
+                            </div>
+                            <h4>Prison Island Tour</h4>
+                            <p>Explore the historic Prison Island and meet the giant tortoises while enjoying crystal clear waters.</p>
+                            <div class="d-flex justify-content-center mt-3">
+                                <button class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#tourModal" data-tour="Prison Island">View Details</button>
                             </div>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Spice Tour -->
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="card h-100">
-                        <span class="tour-type">Cultural</span>
-                        <span class="price-tag">1-2 $135</span>
-                        <img class="card-img-top" src="assets/img/tour/spice tour.jpg" alt="Spice Tour">
-                        <div class="card-body">
-                            <h4 class="card-title">Spice Tour</h4>
-                            <p class="card-text">Discover why Zanzibar is known as the Spice Island with a guided tour through aromatic spice plantations.</p>
-                            <div class="card-buttons">
-                                <button class="btn btn-outline-primary" data-toggle="modal" data-target="#tourModal" data-tour="Spice Tour" data-price="40">Read More</button>
-                                <a href="booking.html" class="btn btn-primary" onclick="bookTour('Spice Tour')">Book Now</a>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tour-card">
+                        <div class="tour-card-image">
+                            <img src="assets/img/tour/spice tour.jpg" alt="Spice Tour">
+                            <span class="tour-type">Cultural</span>
+                            <div class="tour-card-overlay">
+                                <a href="booking.html" class="btn btn-light">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="tour-card-body p-4">
+                            <div class="tour-card-meta">
+                                <span><i class="far fa-clock"></i> Half day</span>
+                                <span><i class="fas fa-user-friends"></i> Max 15</span>
+                                <span><i class="fas fa-star text-warning"></i> 4.8</span>
+                            </div>
+                            <h4>Spice Tour</h4>
+                            <p>Discover why Zanzibar is known as the Spice Island with a guided tour through aromatic spice plantations.</p>
+                            <div class="d-flex justify-content-center mt-3">
+                                <button class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#tourModal" data-tour="Spice Tour">View Details</button>
                             </div>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Jozani Forest -->
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="card h-100">
-                        <span class="tour-type">Nature</span>
-                        <span class="price-tag">1-2$155</span>
-                        <img class="card-img-top" src="assets/img/tour/jozani1.jpg">
-                        <div class="card-body">
-                            <h4 class="card-title">Jozani Forest</h4>
-                            <p class="card-text">Visit the home of the rare Red Colobus monkeys and explore the lush mangrove forest ecosystem.</p>
-                            <div class="card-buttons">
-                                <button class="btn btn-outline-primary" data-toggle="modal" data-target="#tourModal" data-tour="Jozani Forest" data-price="45">Read More</button>
-                                <a href="booking.html" class="btn btn-primary" onclick="bookTour('Jozani Forest')">Book Now</a>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tour-card">
+                        <div class="tour-card-image">
+                            <img src="assets/img/tour/jozani1.jpg" alt="Jozani Forest">
+                            <span class="tour-type">Nature</span>
+                            <div class="tour-card-overlay">
+                                <a href="booking.html" class="btn btn-light">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="tour-card-body p-4">
+                            <div class="tour-card-meta">
+                                <span><i class="far fa-clock"></i> Half day</span>
+                                <span><i class="fas fa-user-friends"></i> Max 8</span>
+                                <span><i class="fas fa-star text-warning"></i> 4.7</span>
+                            </div>
+                            <h4>Jozani Forest</h4>
+                            <p>Visit the home of the rare Red Colobus monkeys and explore the lush mangrove forest ecosystem.</p>
+                            <div class="d-flex justify-content-center mt-3">
+                                <button class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#tourModal" data-tour="Jozani Forest">View Details</button>
                             </div>
                         </div>
                     </div>
                 </div>
-                
-                <!-- Sea Turtle Nungwi -->
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="card h-100">
-                        <span class="tour-type">Wildlife</span>
-                        <span class="price-tag">1-2$115</span>
-                        <img class="card-img-top" src="assets/img/tour/sea turtle nungwi.jpg" alt="Sea Turtle Nungwi">
-                        <div class="card-body">
-                            <h4 class="card-title">Sea Turtle Nungwi</h4>
-                            <p class="card-text">Visit the turtle conservation sanctuary in Nungwi and swim with these magnificent creatures.</p>
-                            <div class="card-buttons">
-                                <button class="btn btn-outline-primary" data-toggle="modal" data-target="#tourModal" data-tour="Sea Turtle Nungwi" data-price="55">Read More</button>
-                                <a href="booking.html" class="btn btn-primary" onclick="bookTour('Sea Turtle Nungwi')">Book Now</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
+
                 <!-- Dolphin Kizimkazi -->
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="card h-100">
-                        <span class="tour-type">Wildlife</span>
-                        <span class="price-tag">1-2$260</span>
-                        <img class="card-img-top" src="assets/img/tour/Dolphin tour.jpg">
-                        <div class="card-body">
-                            <h4 class="card-title">Dolphin Kizimkazi</h4>
-                            <p class="card-text">Swim with dolphins in their natural habitat and enjoy the beautiful southern beaches of Zanzibar.</p>
-                            <div class="card-buttons">
-                                <button class="btn btn-outline-primary" data-toggle="modal" data-target="#tourModal" data-tour="Dolphin Kizimkazi" data-price="60">Read More</button>
-                                <a href="booking.html" class="btn btn-primary" onclick="bookTour('Dolphin Kizimkazi')">Book Now</a>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tour-card">
+                        <div class="tour-card-image">
+                            <img src="assets/img/tour/Dolphin tour.jpg" alt="Dolphin Tour">
+                            <span class="tour-type">Wildlife</span>
+                            <div class="tour-card-overlay">
+                                <a href="booking.html" class="btn btn-light">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="tour-card-body p-4">
+                            <div class="tour-card-meta">
+                                <span><i class="far fa-clock"></i> Half day</span>
+                                <span><i class="fas fa-user-friends"></i> Max 6</span>
+                                <span><i class="fas fa-star text-warning"></i> 4.6</span>
+                            </div>
+                            <h4>Dolphin Kizimkazi</h4>
+                            <p>Swim with dolphins in their natural habitat and enjoy the beautiful southern beaches of Zanzibar.</p>
+                            <div class="d-flex justify-content-center mt-3">
+                                <button class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#tourModal" data-tour="Dolphin Kizimkazi">View Details</button>
                             </div>
                         </div>
                     </div>
                 </div>
-                
-                <!-- Snorkelling Blue Lagoon -->
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="card h-100">
-                        <span class="tour-type">Water</span>
-                        <span class="price-tag">1-2$260</span>
-                        <img class="card-img-top" src="assets/img/tour/safari-blue-snorkel-1.jpg" alt="Snorkelling Blue Lagoon">
-                        <div class="card-body">
-                            <h4 class="card-title">Snorkelling Blue Lagoon</h4>
-                            <p class="card-text">Explore the vibrant underwater world of the Blue Lagoon with its colorful coral reefs and marine life.</p>
-                            <div class="card-buttons">
-                                <button class="btn btn-outline-primary" data-toggle="modal" data-target="#tourModal" data-tour="Snorkelling Blue Lagoon" data-price="55">Read More</button>
-                                <a href="booking.html" class="btn btn-primary" onclick="bookTour('Snorkelling Blue Lagoon')">Book Now</a>
+
+                <!-- Nakupenda Sandbank -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tour-card">
+                        <div class="tour-card-image">
+                            <img src="assets/img/tour/nakupenda_love_island.jpg" alt="Nakupenda Sandbank">
+                            <span class="tour-type">Beach</span>
+                            <div class="tour-card-overlay">
+                                <a href="booking.html" class="btn btn-light">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="tour-card-body p-4">
+                            <div class="tour-card-meta">
+                                <span><i class="far fa-clock"></i> Half day</span>
+                                <span><i class="fas fa-user-friends"></i> Max 10</span>
+                                <span><i class="fas fa-star text-warning"></i> 4.9</span>
+                            </div>
+                            <h4>Nakupenda Sandbank</h4>
+                            <p>Visit the stunning Nakupenda sandbank that appears during low tide and enjoy a seafood BBQ lunch.</p>
+                            <div class="d-flex justify-content-center mt-3">
+                                <button class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#tourModal" data-tour="Nakupenda Sandbank">View Details</button>
                             </div>
                         </div>
                     </div>
                 </div>
-                
-                <!-- Nakupenda Sand Bank -->
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="card h-100">
-                        <span class="tour-type">Beach</span>
-                        <span class="price-tag">1-2$255</span>
-                        <img class="card-img-top" src="assets/img/tour/nakupenda_love_island.jpg">
-                        <div class="card-body">
-                            <h4 class="card-title">Nakupenda Sand Bank</h4>
-                            <p class="card-text">Visit the stunning Nakupenda sandbank that appears during low tide and enjoy a seafood BBQ lunch.</p>
-                            <div class="card-buttons">
-                                <button class="btn btn-outline-primary" data-toggle="modal" data-target="#tourModal" data-tour="Nakupenda Sand Bank" data-price="50">Read More</button>
-                                <a href="booking.html" class="btn btn-primary" onclick="bookTour('Nakupenda Sand Bank')">Book Now</a>
+
+                <!-- Sunset Dhow Cruise -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tour-card">
+                        <div class="tour-card-image">
+                            <img src="assets/img/tour/sunset.jpg" alt="Sunset Dhow Cruise">
+                            <span class="tour-type">Relaxation</span>
+                            <div class="tour-card-overlay">
+                                <a href="booking.html" class="btn btn-light">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="tour-card-body p-4">
+                            <div class="tour-card-meta">
+                                <span><i class="far fa-clock"></i> 2-3 hours</span>
+                                <span><i class="fas fa-user-friends"></i> Max 12</span>
+                                <span><i class="fas fa-star text-warning"></i> 4.8</span>
+                            </div>
+                            <h4>Sunset Dhow Cruise</h4>
+                            <p>Sail on a traditional dhow at sunset, enjoy tropical air and dance to Swahili drums with locals.</p>
+                            <div class="d-flex justify-content-center mt-3">
+                                <button class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#tourModal" data-tour="Sunset Dhow Cruise">View Details</button>
                             </div>
                         </div>
                     </div>
                 </div>
+
+                <!-- Local Village Tour -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tour-card">
+                        <div class="tour-card-image">
+                            <img src="assets/img/tour/village-tour_IP4rt.jpeg" alt="Local Village Tour">
+                            <span class="tour-type">Cultural</span>
+                            <div class="tour-card-overlay">
+                                <a href="booking.html" class="btn btn-light">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="tour-card-body p-4">
+                            <div class="tour-card-meta">
+                                <span><i class="far fa-clock"></i> Full day</span>
+                                <span><i class="fas fa-user-friends"></i> Max 8</span>
+                                <span><i class="fas fa-star text-warning"></i> 4.7</span>
+                            </div>
+                            <h4>Local Village Tour</h4>
+                            <p>Experience authentic Zanzibar life by visiting traditional villages and interacting with locals.</p>
+                            <div class="d-flex justify-content-center mt-3">
+                                <button class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#tourModal" data-tour="Local Village Tour">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cooking Class -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tour-card">
+                        <div class="tour-card-image">
+                            <img src="assets/img/tour/cooking class.jpg" alt="Cooking Class">
+                            <span class="tour-type">Cultural</span>
+                            <div class="tour-card-overlay">
+                                <a href="booking.html" class="btn btn-light">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="tour-card-body p-4">
+                            <div class="tour-card-meta">
+                                <span><i class="far fa-clock"></i> 4-5 hours</span>
+                                <span><i class="fas fa-user-friends"></i> Max 6</span>
+                                <span><i class="fas fa-star text-warning"></i> 4.9</span>
+                            </div>
+                            <h4>Zanzibar Cooking Class</h4>
+                            <p>Learn to prepare authentic Zanzibari dishes with a local chef, including market visit and spice selection.</p>
+                            <div class="d-flex justify-content-center mt-3">
+                                <button class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#tourModal" data-tour="Cooking Class">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mnemba Island -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tour-card">
+                        <div class="tour-card-image">
+                            <img src="assets/img/tour/Mnemba-island-1030x405.png" alt="Mnemba Island">
+                            <span class="tour-type">Adventure</span>
+                            <div class="tour-card-overlay">
+                                <a href="booking.html" class="btn btn-light">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="tour-card-body p-4">
+                            <div class="tour-card-meta">
+                                <span><i class="far fa-clock"></i> Full day</span>
+                                <span><i class="fas fa-user-friends"></i> Max 8</span>
+                                <span><i class="fas fa-star text-warning"></i> 4.8</span>
+                            </div>
+                            <h4>Mnemba Island Tour</h4>
+                            <p>Snorkel at the famous Mnemba Atoll, spot dolphins, and enjoy pristine beaches.</p>
+                            <div class="d-flex justify-content-center mt-3">
+                                <button class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#tourModal" data-tour="Mnemba Island">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-5" data-aos="fade-up">
+                <a href="booking.html" class="btn btn-primary btn-lg">Book Your Tour Now</a>
             </div>
         </div>
     </section>
@@ -448,116 +788,182 @@ body {
     <!-- Tanzania Safaris Section -->
     <section id="safaris" class="py-5">
         <div class="container">
-            <h2 class="section-title" data-aos="fade-up">Tanzania Safaris</h2>
-            <p class="text-center mb-5" data-aos="fade-up" data-aos-delay="100">Experience the incredible wildlife and natural beauty of Tanzania</p>
+            <div class="section-header text-center mb-5" data-aos="fade-up">
+                <h6 class="text-primary text-uppercase">Adventure</h6>
+                <h2 class="section-title">Tanzania Safaris</h2>
+                <p class="text-muted">Experience the incredible wildlife and natural beauty of Tanzania</p>
+            </div>
             
-            <div class="row">
+            <div class="row g-4">
                 <!-- Serengeti Safari -->
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="card h-100">
-                        <span class="tour-type">Wildlife</span>
-                        <span class="price-tag">$350</span>
-                        <img class="card-img-top" src="assets/img/safari/Serengeti-National-Park-zebra.jpg">
-                        <div class="card-body">
-                            <h4 class="card-title">Serengeti Safari</h4>
-                            <p class="card-text">Experience the world-famous Serengeti National Park and witness the incredible wildlife of Tanzania.</p>
-                            <div class="card-buttons">
-                                <button class="btn btn-outline-primary" data-toggle="modal" data-target="#tourModal" data-tour="Serengeti Safari" data-price="350">Read More</button>
-                                <a href="booking.html" class="btn btn-primary" onclick="bookTour('Serengeti Safari')">Book Now</a>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tour-card">
+                        <div class="tour-card-image">
+                            <img src="assets/img/safari/Serengeti-National-Park-zebra.jpg" alt="Serengeti Safari">
+                            <span class="tour-type">Wildlife</span>
+                            <div class="tour-card-overlay">
+                                <a href="booking.html" class="btn btn-light">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="tour-card-body p-4">
+                            <div class="tour-card-meta">
+                                <span><i class="far fa-clock"></i> 3-7 days</span>
+                                <span><i class="fas fa-user-friends"></i> Max 6</span>
+                                <span><i class="fas fa-star text-warning"></i> 4.9</span>
+                            </div>
+                            <h4>Serengeti Safari</h4>
+                            <p>Experience the world-famous Serengeti National Park and witness the incredible wildlife of Tanzania.</p>
+                            <div class="d-flex justify-content-center mt-3">
+                                <button class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#tourModal" data-tour="Serengeti Safari">View Details</button>
                             </div>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Ngorongoro Crater -->
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="card h-100">
-                        <span class="tour-type">Wildlife</span>
-                        <span class="price-tag">$300</span>
-                        <img class="card-img-top" src="assets/img/safari/ngorongoro tour.jpg">
-                        <div class="card-body">
-                            <h4 class="card-title">Ngorongoro Crater</h4>
-                            <p class="card-text">Explore the UNESCO World Heritage site known as the 'Garden of Eden' with its diverse wildlife.</p>
-                            <div class="card-buttons">
-                                <button class="btn btn-outline-primary" data-toggle="modal" data-target="#tourModal" data-tour="Ngorongoro Crater" data-price="300">Read More</button>
-                                <a href="booking.html" class="btn btn-primary" onclick="bookTour('Ngorongoro Crater')">Book Now</a>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tour-card">
+                        <div class="tour-card-image">
+                            <img src="assets/img/safari/ngorongoro tour.jpg" alt="Ngorongoro Crater">
+                            <span class="tour-type">Wildlife</span>
+                            <div class="tour-card-overlay">
+                                <a href="booking.html" class="btn btn-light">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="tour-card-body p-4">
+                            <div class="tour-card-meta">
+                                <span><i class="far fa-clock"></i> 2-3 days</span>
+                                <span><i class="fas fa-user-friends"></i> Max 6</span>
+                                <span><i class="fas fa-star text-warning"></i> 4.8</span>
+                            </div>
+                            <h4>Ngorongoro Crater</h4>
+                            <p>Explore the UNESCO World Heritage site known as the 'Garden of Eden' with its diverse wildlife.</p>
+                            <div class="d-flex justify-content-center mt-3">
+                                <button class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#tourModal" data-tour="Ngorongoro Crater">View Details</button>
                             </div>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Mikumi National Park -->
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="card h-100">
-                        <span class="tour-type">Wildlife</span>
-                        <span class="price-tag">$250</span>
-                        <img class="card-img-top" src="assets/img/safari/1-day-mikumi-national-park.jpg">
-                        <div class="card-body">
-                            <h4 class="card-title">Mikumi National Park</h4>
-                            <p class="card-text">Visit Tanzania's fourth-largest national park, home to lions, zebras, wildebeest, and elephants.</p>
-                            <div class="card-buttons">
-                                <button class="btn btn-outline-primary" data-toggle="modal" data-target="#tourModal" data-tour="Mikumi National Park" data-price="250">Read More</button>
-                                <a href="booking.html" class="btn btn-primary" onclick="bookTour('Mikumi National Park')">Book Now</a>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tour-card">
+                        <div class="tour-card-image">
+                            <img src="assets/img/safari/1-day-mikumi-national-park.jpg" alt="Mikumi National Park">
+                            <span class="tour-type">Wildlife</span>
+                            <div class="tour-card-overlay">
+                                <a href="booking.html" class="btn btn-light">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="tour-card-body p-4">
+                            <div class="tour-card-meta">
+                                <span><i class="far fa-clock"></i> 1-3 days</span>
+                                <span><i class="fas fa-user-friends"></i> Max 6</span>
+                                <span><i class="fas fa-star text-warning"></i> 4.7</span>
+                            </div>
+                            <h4>Mikumi National Park</h4>
+                            <p>Visit Tanzania's fourth-largest national park, home to lions, zebras, wildebeest, and elephants.</p>
+                            <div class="d-flex justify-content-center mt-3">
+                                <button class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#tourModal" data-tour="Mikumi National Park">View Details</button>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Mount Kilimanjaro -->
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="card h-100">
-                        <span class="tour-type">Mountain</span>
-                        <span class="price-tag">$1800</span>
-                        <img class="card-img-top" src="assets/img/safari/kilimanjaro_photo_gallery.jpg">
-                        <div class="card-body">
-                            <h4 class="card-title">Mount Kilimanjaro</h4>
-                            <p class="card-text">Climb Africa's highest peak and experience the breathtaking views from the "Roof of Africa".</p>
-                            <div class="card-buttons">
-                                <button class="btn btn-outline-primary" data-toggle="modal" data-target="#tourModal" data-tour="Mount Kilimanjaro" data-price="1800">Read More</button>
-                                <a href="booking.html" class="btn btn-primary" onclick="bookTour('Mount Kilimanjaro')">Book Now</a>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tour-card">
+                        <div class="tour-card-image">
+                            <img src="assets/img/safari/kilimanjaro_photo_gallery.jpg" alt="Mount Kilimanjaro">
+                            <span class="tour-type">Mountain</span>
+                            <div class="tour-card-overlay">
+                                <a href="booking.html" class="btn btn-light">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="tour-card-body p-4">
+                            <div class="tour-card-meta">
+                                <span><i class="far fa-clock"></i> 5-9 days</span>
+                                <span><i class="fas fa-user-friends"></i> Max 10</span>
+                                <span><i class="fas fa-star text-warning"></i> 4.9</span>
+                            </div>
+                            <h4>Mount Kilimanjaro</h4>
+                            <p>Climb Africa's highest peak and experience the breathtaking views from the "Roof of Africa".</p>
+                            <div class="d-flex justify-content-center mt-3">
+                                <button class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#tourModal" data-tour="Mount Kilimanjaro">View Details</button>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Mount Meru -->
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="card h-100">
-                        <span class="tour-type">Mountain</span>
-                        <span class="price-tag">$1200</span>
-                        <img class="card-img-top" src="assets/img/safari/mount meru climbing.jpg">
-                        <div class="card-body">
-                            <h4 class="card-title">Mount Meru</h4>
-                            <p class="card-text">Trek Tanzania's second-highest peak with stunning views of Mount Kilimanjaro and diverse wildlife.</p>
-                            <div class="card-buttons">
-                                <button class="btn btn-outline-primary" data-toggle="modal" data-target="#tourModal" data-tour="Mount Meru" data-price="1200">Read More</button>
-                                <a href="booking.html" class="btn btn-primary" onclick="bookTour('Mount Meru')">Book Now</a>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tour-card">
+                        <div class="tour-card-image">
+                            <img src="assets/img/safari/mount meru climbing.jpg" alt="Mount Meru">
+                            <span class="tour-type">Mountain</span>
+                            <div class="tour-card-overlay">
+                                <a href="booking.html" class="btn btn-light">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="tour-card-body p-4">
+                            <div class="tour-card-meta">
+                                <span><i class="far fa-clock"></i> 3-4 days</span>
+                                <span><i class="fas fa-user-friends"></i> Max 8</span>
+                                <span><i class="fas fa-star text-warning"></i> 4.7</span>
+                            </div>
+                            <h4>Mount Meru</h4>
+                            <p>Trek Tanzania's second-highest peak with stunning views of Mount Kilimanjaro and diverse wildlife.</p>
+                            <div class="d-flex justify-content-center mt-3">
+                                <button class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#tourModal" data-tour="Mount Meru">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarangire National Park -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tour-card">
+                        <div class="tour-card-image">
+                            <img src="assets/img/safari/safari_serengeti_balloon.jpg" alt="Tarangire National Park">
+                            <span class="tour-type">Wildlife</span>
+                            <div class="tour-card-overlay">
+                                <a href="booking.html" class="btn btn-light">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="tour-card-body p-4">
+                            <div class="tour-card-meta">
+                                <span><i class="far fa-clock"></i> 1-3 days</span>
+                                <span><i class="fas fa-user-friends"></i> Max 6</span>
+                                <span><i class="fas fa-star text-warning"></i> 4.8</span>
+                            </div>
+                            <h4>Tarangire National Park</h4>
+                            <p>Famous for its large elephant herds and ancient baobab trees, perfect for wildlife photography.</p>
+                            <div class="d-flex justify-content-center mt-3">
+                                <button class="btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#tourModal" data-tour="Tarangire National Park">View Details</button>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-            
+
             <div class="text-center mt-5" data-aos="fade-up">
-                <a href="booking.html" class="btn btn-lg btn-primary">View All Tours & Safaris</a>
+                <a href="booking.html" class="btn btn-primary btn-lg">Plan Your Safari Adventure</a>
             </div>
         </div>
     </section>
 
     <!-- Tour Modal -->
-    <div class="modal fade tour-modal" id="tourModal" tabindex="-1" role="dialog" aria-labelledby="tourModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg" role="document">
+    <div class="modal fade tour-modal" id="tourModal" tabindex="-1" aria-labelledby="tourModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
             <div class="modal-content">
                 <div class="modal-header">
                     <h5 class="modal-title" id="tourModalLabel">Tour Details</h5>
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                        <span aria-hidden="true">&times;</span>
-                    </button>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body">
                     <img src="/placeholder.svg" alt="Tour Image" class="tour-img" id="modalTourImg">
                     <h4 id="modalTourTitle"></h4>
-                    <div class="tour-price" id="modalTourPrice"></div>
+                   
                     <div class="tour-details">
                         <h5>Tour Highlights</h5>
                         <ul id="modalTourHighlights"></ul>
@@ -572,7 +978,7 @@ body {
                     </div>
                 </div>
                 <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
                     <a href="booking.html" class="btn btn-primary" id="modalBookBtn">Book This Tour</a>
                 </div>
             </div>
@@ -586,7 +992,7 @@ body {
             <div class="row">
                 <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
                     <div class="testimonial-card">
-                        <p class="testimonial-text">Our tour with Zansule was absolutely amazing! The guides were knowledgeable and friendly, and the experiences were unforgettable.</p>
+                        <p class="testimonial-text">Our tour with Proud Zanzibar tours was absolutely amazing! The guides were knowledgeable and friendly, and the experiences were unforgettable.</p>
                         <div class="testimonial-author">
                             <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Sarah Johnson">
                             <div class="testimonial-author-info">
@@ -723,14 +1129,12 @@ body {
 </section>
 
 <!-- Review Modal -->
-<div class="modal fade" id="reviewModal" tabindex="-1" role="dialog" aria-labelledby="reviewModalLabel" aria-hidden="true">
-    <div class="modal-dialog" role="document">
+<div class="modal fade" id="reviewModal" tabindex="-1" aria-labelledby="reviewModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
         <div class="modal-content">
             <div class="modal-header">
                 <h5 class="modal-title" id="reviewModalLabel">Submit Your Review</h5>
-                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                    <span aria-hidden="true">&times;</span>
-                </button>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
                
@@ -759,9 +1163,6 @@ body {
                             <optgroup label="Tanzania Safaris">
                                 <option value="Serengeti Safari">Serengeti Safari</option>
                                 <option value="Ngorongoro Crater">Ngorongoro Crater</option>
-                                <option value="Mikumi National Park">Mikumi National Park</option>
-                                <option value="Mount Kilimanjaro">Mount Kilimanjaro</option>
-                                <option value="Mount Meru">Mount Meru</option>
                             </optgroup>
                         </select>
                     </div>
@@ -783,7 +1184,7 @@ body {
                 </form>
             </div>
             <div class="modal-footer">
-                <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancel</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
                 <button type="button" class="btn btn-primary" id="submitReview">Submit Review</button>
             </div>
         </div>
@@ -791,97 +1192,108 @@ body {
 </div>
 
     <!-- Contact Section -->
-    <section id="contact" class="py-5">
+    <section id="contact" class="contact-section py-5">
         <div class="container">
-            <h2 class="section-title" data-aos="fade-up">Contact Us</h2>
-            <div class="row">
-                <div class="col-lg-5" data-aos="fade-right" data-aos-delay="100">
-                    <div class="contact-info p-4 bg-white rounded shadow-sm">
-                        <h3 class="mb-4">Get In Touch</h3>
-                        <div class="contact-item">
-                            <div class="icon-box">
+            <div class="section-header text-center mb-5" data-aos="fade-up">
+                <h6 class="text-primary text-uppercase">Contact Us</h6>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="text-muted">We're here to help plan your perfect Zanzibar adventure</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Contact Information -->
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-info">
+                        <div class="contact-card mb-4">
+                            <div class="contact-icon">
                                 <i class="fas fa-map-marker-alt"></i>
                             </div>
-                            <div>
-                                <h5>Address</h5>
-                                <p>Stone Town, Zanzibar, Tanzania</p>
-                            </div>
+                            <h5>Visit Us</h5>
+                            <p>Stone Town, Zanzibar<br>Tanzania</p>
                         </div>
-                        <div class="contact-item">
-                            <div class="icon-box">
-                                <i class="fas fa-phone"></i>
+
+                        <div class="contact-card mb-4">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
                             </div>
-                            <div>
-                                <h5>Phone & WhatsApp</h5>
-                                <p><a href="tel:+255772408250">0772408250</a> / <a href="tel:+255782064800">0787206480</a></p>
-                                <div class="mt-2">
-                                    <a href="https://wa.me/255772408250" class="btn btn-success btn-sm" target="_blank">
-                                        <i class="fab fa-whatsapp mr-1"></i> Chat on WhatsApp
-                                    </a>
-                                </div>
-                            </div>
+                            <h5>Call Us</h5>
+                            <p>
+                                <a href="tel:+255772408250" class="text-dark">+255 772 408 250</a><br>
+                                <a href="tel:+255782064800" class="text-dark">+255 782 064 800</a>
+                            </p>
+                            <a href="https://wa.me/255772408250" class="btn btn-success btn-sm">
+                                <i class="fab fa-whatsapp me-2"></i>Chat on WhatsApp
+                            </a>
                         </div>
-                        <div class="contact-item">
-                            <div class="icon-box">
+
+                        <div class="contact-card mb-4">
+                            <div class="contact-icon">
                                 <i class="fas fa-envelope"></i>
                             </div>
-                            <div>
-                                <h5>Email</h5>
-                                <p><a href="mailto:info@proudzanzibartours.com">info@proudzanzibartours.com</a></p>
-                            </div>
+                            <h5>Email Us</h5>
+                            <p>
+                                <a href="mailto:info@proudzanzibartours.com" class="text-dark">info@proudzanzibartours.com</a>
+                            </p>
                         </div>
-                        <div class="contact-item">
-                            <div class="icon-box">
-                                <i class="fab fa-facebook-f"></i>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
                             </div>
-                            <div>
-                                <h5>Facebook</h5>
-                                <p><a href="https://www.facebook.com/zansuletourandsafaris" target="_blank">zansule tour & safaris</a></p>
-                            </div>
+                            <h5>Working Hours</h5>
+                            <p>Monday - Sunday: 24/7<br>Always available for you</p>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-7" data-aos="fade-left" data-aos-delay="200">
-                    <div class="contact-form p-4 bg-white rounded shadow-sm">
-                        <h3 class="mb-4">Send Us a Message</h3>
-                        <form id="contactForm" action="https://formspree.io/f/xwpoozjq" method="POST">
-                            <div class="row">
+
+                <!-- Contact Form -->
+                <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-form-card">
+                        <form id="contactForm" action="https://formspree.io/f/xwpoozjq" method="POST" class="contact-form">
+                            <div class="row g-3">
                                 <div class="col-md-6">
-                                    <div class="form-group">
-                                        <label for="name">Your Name*</label>
-                                        <input type="text" class="form-control" id="name" name="name" placeholder="Enter your name" required>
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="name" name="name" placeholder="Your Name" required>
+                                        <label for="name">Your Name</label>
                                     </div>
                                 </div>
                                 <div class="col-md-6">
-                                    <div class="form-group">
-                                        <label for="email">Your Email*</label>
-                                        <input type="email" class="form-control" id="email" name="email" placeholder="Enter your email" required>
+                                    <div class="form-floating">
+                                        <input type="email" class="form-control" id="email" name="email" placeholder="Your Email" required>
+                                        <label for="email">Your Email</label>
                                     </div>
                                 </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <select class="form-select" id="tour" name="tour">
+                                            <option value="General Inquiry">General Inquiry</option>
+                                            <optgroup label="Zanzibar Tours">
+                                                <option value="Stone Town Tour">Stone Town Tour</option>
+                                                <option value="Safari Blue">Safari Blue</option>
+                                                <option value="Prison Island Tour">Prison Island Tour</option>
+                                                <option value="Spice Tour">Spice Tour</option>
+                                                <option value="Custom Tour">Custom Tour Package</option>
+                                            </optgroup>
+                                            <optgroup label="Tanzania Safaris">
+                                                <option value="Serengeti Safari">Serengeti Safari</option>
+                                                <option value="Ngorongoro Crater">Ngorongoro Crater</option>
+                                            </optgroup>
+                                        </select>
+                                        <label for="tour">Interested In</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <textarea class="form-control" id="message" name="message" placeholder="Your Message" style="height: 150px" required></textarea>
+                                        <label for="message">Your Message</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary btn-lg w-100">
+                                        <i class="fas fa-paper-plane me-2"></i>Send Message
+                                    </button>
+                                </div>
                             </div>
-                            <div class="form-group">
-                                <label for="tour">Interested In</label>
-                                <select class="form-control" id="tour" name="tour">
-                                    <option value="General Inquiry">General Inquiry</option>
-                                    <option value="Stone Town Tour">Stone Town Tour</option>
-                                    <option value="Safari Blue">Safari Blue</option>
-                                    <option value="Prison Island Tour">Prison Island Tour</option>
-                                    <option value="Spice Tour">Spice Tour</option>
-                                    <option value="Jozani Forest">Jozani Forest</option>
-                                    <option value="Sea Turtle Nungwi">Sea Turtle Nungwi</option>
-                                    <option value="Dolphin Kizimkazi">Dolphin Kizimkazi</option>
-                                    <option value="Serengeti Safari">Serengeti Safari</option>
-                                    <option value="Ngorongoro Crater">Ngorongoro Crater</option>
-                                    <option value="Custom Tour">Custom Tour Package</option>
-                                </select>
-                            </div>
-                            <div class="form-group">
-                                <label for="message">Your Message*</label>
-                                <textarea class="form-control" id="message" name="message" rows="5" placeholder="Enter your message" required></textarea>
-                            </div>
-                            <input type="hidden" name="_subject" value="New Contact Form Submission">
-                            <input type="hidden" name="_replyto" value="kimumilangali@gmail.com">
-                            <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
                         </form>
                     </div>
                 </div>
@@ -931,114 +1343,146 @@ body {
 
 
     <!-- Footer -->
-    <footer class="py-5 bg-dark text-white">
+    <footer class="footer py-5">
         <div class="container">
             <div class="row">
                 <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
                     <h4 class="footer-title">Proud Zanzibar Tours</h4>
                     <p>Providing unforgettable experiences in Zanzibar and Tanzania since 2010.</p>
                     <div class="social-icons">
-                        <a href="https://www.facebook.com/zansuletourandsafaris" target="_blank"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://www.instagram.com/selengofm" target="_blank"><i class="fab fa-instagram"></i></a>
-                        <a href="https://wa.me/255772408250" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.facebook.com/zansuletourandsafaris" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/selengofm" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/255772408250" target="_blank" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
                     <h5 class="footer-title">Quick Links</h5>
                     <ul class="footer-links">
-                        <li><a href="#">Home</a></li>
-                        <li><a href="https://resume-woad-three.vercel.app/">About Developer</a></li>
-                        <li><a href="#tours">Zanzibar Tours</a></li>
-                        <li><a href="#safaris">Tanzania Safaris</a></li>
-                        <li><a href="gallery.html">Gallery</a></li>
-                        <li><a href="booking.html">Book a Tour</a></li>
-                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#"><i class="fas fa-home"></i>Home</a></li>
+                        <li><a href="https://resume-woad-three.vercel.app/"><i class="fas fa-user"></i>About Developer</a></li>
+                        <li><a href="#tours"><i class="fas fa-umbrella-beach"></i>Zanzibar Tours</a></li>
+                        <li><a href="#safaris"><i class="fas fa-hippo"></i>Tanzania Safaris</a></li>
+                        <li><a href="gallery.html"><i class="fas fa-images"></i>Gallery</a></li>
+                        <li><a href="booking.html"><i class="fas fa-calendar-check"></i>Book a Tour</a></li>
+                        <li><a href="#contact"><i class="fas fa-envelope"></i>Contact Us</a></li>
                     </ul>
                 </div>
                 <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
                     <h5 class="footer-title">Contact Us</h5>
                     <ul class="footer-links">
-                        <li><i class="fas fa-envelope mr-2"></i><a href="mailto:selemansefm8080@gmail.com">selemansefm8080@gmail.com</a></li>
-                        <li><i class="fab fa-facebook-f mr-2"></i><a href="https://www.facebook.com/zansuletourandsafaris" target="_blank">zansule tour & safaris</a></li>
-                        <li><i class="fas fa-phone mr-2"></i><a href="tel:+255772408250">0772408250</a> / <a href="tel:+255782064800">0787206480</a></li>
-                        <li><i class="fab fa-whatsapp mr-2"></i><a href="https://wa.me/255772408250" target="_blank">WhatsApp Chat</a></li>
-                        <li><i class="fab fa-instagram mr-2"></i><a href="https://www.instagram.com/selengofm" target="_blank">@selengofm</a></li>
-                        <li><i class="fas fa-map-marker-alt mr-2"></i>Stone Town, Zanzibar, Tanzania</li>
+                        <li>
+                            <a href="mailto:selemansefm8080@gmail.com">
+                                <i class="fas fa-envelope"></i>selemansefm8080@gmail.com
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.facebook.com/zansuletourandsafaris" target="_blank">
+                                <i class="fab fa-facebook-f"></i>zansule tour & safaris
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tel:+255772408250">
+                                <i class="fas fa-phone"></i>0772408250 / 0787206480
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/255772408250" target="_blank">
+                                <i class="fab fa-whatsapp"></i>WhatsApp Chat
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/selengofm" target="_blank">
+                                <i class="fab fa-instagram"></i>@selengofm
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="no-transform">
+                                <i class="fas fa-map-marker-alt"></i>Stone Town, Zanzibar, Tanzania
+                            </a>
+                        </li>
                     </ul>
                 </div>
             </div>
-            <hr class="my-4 bg-light opacity-25">
-          <div class="text-center">
-    <p class="mb-0">
-        Designed by 
-        <a href="mailto:kimumilangali@gmail.com">Milangali Kimu</a>
-    </p>
-    <p class="mb-0">&copy; 2025 Proud Zanzibar Tours. All rights reserved.</p>
-</div>
-
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-2">
+                    Designed by 
+                    <a href="mailto:kimumilangali@gmail.com">Milangali Kimu</a>
+                </p>
+                <p class="mb-0">&copy; 2025 Proud Zanzibar Tours. All rights reserved.</p>
+            </div>
         </div>
     </footer>
 
     <!-- Back to Top Button -->
-    <div id="back-to-top">
+    <button id="back-to-top" class="back-to-top" aria-label="Back to Top">
         <i class="fas fa-arrow-up"></i>
-    </div>
+    </button>
 
-    <!-- Fixed WhatsApp Button -->
-    <a href="https://wa.me/255772408250" class="whatsapp-float" target="_blank">
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/255772408250" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
         <i class="fab fa-whatsapp"></i>
         <span class="whatsapp-text">Chat with us</span>
     </a>
 
-    <!-- Mobile Bottom Navigation -->
-    <div class="mobile-bottom-nav">
-        <a href="#" class="mobile-nav-item active">
-            <i class="fas fa-home"></i>
-            <span>Home</span>
-        </a>
-        <a href="#tours" class="mobile-nav-item">
-            <i class="fas fa-umbrella-beach"></i>
-            <span>Tours</span>
-        </a>
-        <a href="nearby-tours.html" class="mobile-nav-item">
-            <i class="fas fa-map-marker-alt"></i>
-            <span>Nearby</span>
-        </a>
-        <a href="booking.html" class="mobile-nav-item">
-            <i class="fas fa-calendar-check"></i>
-            <span>Book</span>
-        </a>
-        <a href="#contact" class="mobile-nav-item">
-            <i class="fas fa-envelope"></i>
-            <span>Contact</span>
-        </a>
-    </div>
-
-    <!-- Bootstrap core JavaScript -->
-     
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-    <!-- Slick Carousel -->
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
-    <!-- AOS Animation Library -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <!-- Custom JavaScript -->
     <script src="script.js"></script>
-    <!-- jQuery, Popper.js, and Bootstrap JS -->
-   <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXd5/4gjV9aAmcyiR6/YY1EqZehjOOj2x2xlLr34m68kkOZo6PPQWqEDJWY+faI" crossorigin="anonymous"></script>
-   <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDuFv3szZs2i8TqSK4k9OOCx2TwNjz5RT91cK+M3fDQJ27Kjwh" crossorigin="anonymous"></script>
-   <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B0UglyR+LyLkLQiaYbO6r1ZF5SrPo0iEjwBvKU7imGF6PhQJtn2EQRLn2V1Z2T6U" crossorigin="anonymous"></script>
 
+    <!-- Initialize Scripts -->
     <script>
-        // Initialize AOS animation library
+        // Initialize AOS
         AOS.init({
             duration: 800,
             easing: 'ease-in-out',
-            once: true
+            once: true,
+            mirror: false
+        });
+
+        // Initialize Slick Slider
+        $('.hero-slider').slick({
+            dots: true,
+            arrows: true,
+            infinite: true,
+            speed: 500,
+            fade: true,
+            cssEase: 'linear',
+            autoplay: true,
+            autoplaySpeed: 5000
+        });
+
+        // Back to Top Button
+        $(window).scroll(function() {
+            if ($(this).scrollTop() > 100) {
+                $('#back-to-top').fadeIn();
+            } else {
+                $('#back-to-top').fadeOut();
+            }
+        });
+
+        $('#back-to-top').click(function() {
+            $('html, body').animate({scrollTop : 0}, 800);
+            return false;
+        });
+
+        // Navbar Scroll
+        $(window).scroll(function() {
+            if ($(this).scrollTop() > 50) {
+                $('.main-navbar').addClass('scrolled');
+            } else {
+                $('.main-navbar').removeClass('scrolled');
+            }
         });
     </script>
-
 
     <!-- Toast Script -->
 <script>
@@ -1082,17 +1526,6 @@ document.getElementById("submitReview").addEventListener("click", async function
   }
 });
 </script>
-
-  
-<!-- GTranslate Settings -->
-<div class="gtranslate_wrapper"></div>
-<script>window.gtranslateSettings = {"default_language":"en","languages":["en","fr","it","es"],"wrapper_selector":".gtranslate_wrapper"}</script>
-<script src="https://cdn.gtranslate.net/widgets/latest/float.js" defer></script>
-
-<!-- GTranslate Script -->
-<script src="https://cdn.gtranslate.net/widgets/latest/float.js" defer></script>
-
-
 
 
 </body>

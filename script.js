@@ -191,7 +191,7 @@ document.addEventListener("DOMContentLoaded", () => {
     modal.find("#modalTourPrice").text(`$${tourPrice} per person`);
 
     // Set the book now button link
-    modal.find("#modalBookBtn").attr("onclick", `bookTour('${tourName}')`);
+   // modal.find("#modalBookBtn").attr("onclick", `bookTour('${tourName}')`);
 
     // Set tour image
     let tourImage = "";
@@ -215,7 +215,164 @@ document.addEventListener("DOMContentLoaded", () => {
             "Hotel pickup and drop-off (Stone Town area)",
           ]
         );
-        break;
+        break; case "Sunset Dhow Cruise (Nungwi)":
+  tourImage = "assets/img/tour/sunset_dhow_nungwi.jpg";
+  setTourDetails(
+    modal,
+    [
+      "Sail on a traditional wooden dhow",
+      "Experience breathtaking sunset views",
+      "Live Swahili music and dancing onboard",
+      "Relaxing atmosphere with tropical breeze",
+    ],
+    "Unwind aboard a traditional dhow as you cruise along the coast of Nungwi during sunset. Enjoy local Swahili music and dancing, fresh sea air, and picturesque views.",
+    [
+      "Dhow sailing cruise",
+      "Swahili music and entertainment",
+      "Snacks and soft drinks",
+      "Hotel pickup (optional)",
+    ]
+  );
+  break;
+case "Dolphin Tour (Mnemba)":
+  tourImage = "assets/img/tour/dolphin_tour.jpg";
+  setTourDetails(
+    modal,
+    [
+      "Boat ride to Mnemba Island",
+      "Dolphin watching experience",
+      "Snorkeling at coral reef",
+      "Sandbank visit and swim",
+    ],
+    "Enjoy a full-day adventure around Mnemba Island. Spot dolphins in their natural habitat, snorkel in crystal-clear waters, and relax on a sandbank beach.",
+    [
+      "Boat and guide services",
+      "Snorkeling gear",
+      "Lunch and refreshments",
+      "Hotel pickup and drop-off",
+    ]
+  );
+  break;
+case "Zanzibar Caves Tour":
+  tourImage = "assets/img/tour/zanzibar_caves.jpg";
+  setTourDetails(
+    modal,
+    [
+      "Explore Salam Cave and its hidden depths",
+      "Learn about the geology and history",
+      "Walkthrough experience with local guides",
+      "Great for nature and history lovers",
+    ],
+    "Discover the mysterious Zanzibar caves, including Salam Cave, known for its fascinating formations and stories. A cultural and natural experience all in one.",
+    [
+      "Entrance fee",
+      "Professional guide",
+      "Bottled water",
+      "Transport (optional)",
+    ]
+  );
+  break; case "Kendwa Rock Beach":
+  tourImage = "assets/img/tour/kendwa_rock.jpg";
+  setTourDetails(
+    modal,
+    [
+      "Relax at one of Zanzibar's top beaches",
+      "Swim in turquoise waters",
+      "Chill at beachside restaurants and bars",
+      "Perfect for sunbathing and photos",
+    ],
+    "Spend your day relaxing at Kendwa Rock Beach, known for its wide, white sands, calm waters, and great beach vibe. Ideal for couples, families, and solo travelers.",
+    [
+      "Access to beach",
+      "Beach gear (on request)",
+      "Optional guided walk",
+      "Transport from hotel (optional)",
+    ]
+  );
+  break;
+case "Aquarium Turtles":
+  tourImage = "assets/img/tour/aquarium_turtles.jpg";
+  setTourDetails(
+    modal,
+    [
+      "See and learn about sea tortoises",
+      "Swim and interact with the turtles",
+      "Feed the turtles in a safe environment",
+      "Guided conservation experience",
+    ],
+    "A hands-on encounter at Zanzibar Aquarium where you can feed, swim with, and learn about turtle conservation. Perfect for families and wildlife lovers.",
+    [
+      "Aquarium entry fee",
+      "Feeding session",
+      "Swimming with turtles",
+      "Guided tour",
+    ]
+  );
+  break;
+case "Nungwi Beach Walk":
+  tourImage = "assets/img/tour/nungwi_beach.jpg";
+  setTourDetails(
+    modal,
+    [
+      "Walk on the famous Nungwi white sand beach",
+      "Swim and sunbathe in peaceful areas",
+      "Explore local seaside restaurants",
+      "Discover local street life and culture",
+    ],
+    "Enjoy a scenic walk along Nungwi Beach, interact with locals, taste beachside cuisine, and take in beautiful coastal views. Great for casual exploration.",
+    [
+      "Walking guide (optional)",
+      "Map of local highlights",
+      "Access to beach",
+      "Refreshments (optional)",
+    ]
+  );
+  break;
+case "Zanzibar Local Village Tour":
+  tourImage = "assets/img/tour/local_village.jpg";
+  setTourDetails(
+    modal,
+    [
+      "Visit authentic villages like Muyuni and central Zanzibar",
+      "Experience traditional Zanzibar culture and lifestyle",
+      "Interact with local communities",
+      "See traditional housing and crafts",
+      "Enjoy a full day cultural immersion"
+    ],
+    "Explore the real Zanzibar through a full-day village tour. Learn about local traditions, meet village elders, and experience the island's cultural heritage firsthand in places like Muyuni and central Zanzibar.",
+    [
+      "Professional English-speaking guide",
+      "Soft drinks",
+      "All entrance fees",
+      "Lunch with local dishes"
+    ]
+  );
+  break;
+
+case "Zanzibar Cooking Class":
+  tourImage = "assets/img/tour/zanzibar_cooking_class.jpg";
+  setTourDetails(
+    modal,
+    [
+      "Shop at the famous Darajani Market",
+      "Learn to cook traditional Zanzibar dishes like Pilau and Mchuzi wa Pweza",
+      "Taste local tropical fruits like mangoes and pineapples",
+      "Led by a local chef",
+      "Visit the spice and fruit market"
+    ],
+    "Join our interactive Zanzibar Cooking Class with a local market experience. Start with shopping at Darajani Market and dive into preparing classic Swahili dishes under the guidance of an expert local chef.",
+    [
+      "Professional guide",
+      "All cooking tools and ingredients",
+      "Fresh tropical fruits",
+      "Fresh juice",
+      "Local chef assistance",
+      "Government fees"
+    ]
+  );
+  break;
+
+
       case "Safari Blue":
         tourImage = "assets/img/tour/safari_blue_in_zanzibar.jpg";
         setTourDetails(
@@ -963,3 +1120,276 @@ async function loadReviews() {
 }
 
 loadReviews();
+
+// Initialize AOS Animation Library
+AOS.init({
+    duration: 800,
+    easing: 'ease-in-out',
+    once: true,
+    offset: 100
+});
+
+// Initialize Flatpickr Date Picker
+document.addEventListener('DOMContentLoaded', function() {
+    // Initialize date picker with minimum date as tomorrow
+    const tomorrow = new Date();
+    tomorrow.setDate(tomorrow.getDate() + 1);
+    
+    flatpickr("#tourDate", {
+        minDate: tomorrow,
+        dateFormat: "Y-m-d",
+        altInput: true,
+        altFormat: "F j, Y",
+        disableMobile: "true"
+    });
+
+    // Form handling
+    const bookingForm = document.getElementById('bookingForm');
+    const tourType = document.getElementById('tourType');
+    const climbingExperienceGroup = document.getElementById('climbingExperienceGroup');
+    const accommodationYes = document.getElementById('accommodationYes');
+    const accommodationNo = document.getElementById('accommodationNo');
+    const accommodationOptions = document.getElementById('accommodationOptions');
+
+    // Show/hide climbing experience based on tour selection
+    if (tourType) {
+        tourType.addEventListener('change', function() {
+            const selectedTour = this.value.toLowerCase();
+            if (selectedTour.includes('kilimanjaro') || selectedTour.includes('mount meru')) {
+                climbingExperienceGroup.classList.remove('d-none');
+            } else {
+                climbingExperienceGroup.classList.add('d-none');
+            }
+        });
+    }
+
+    // Show/hide accommodation options
+    if (accommodationYes && accommodationNo) {
+        accommodationYes.addEventListener('change', function() {
+            if (this.checked) {
+                accommodationOptions.classList.remove('d-none');
+            }
+        });
+
+        accommodationNo.addEventListener('change', function() {
+            if (this.checked) {
+                accommodationOptions.classList.add('d-none');
+            }
+        });
+    }
+
+    // Form validation and submission
+    if (bookingForm) {
+        bookingForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            if (validateForm()) {
+                // Show loading state
+                const submitBtn = this.querySelector('button[type="submit"]');
+                const originalText = submitBtn.innerHTML;
+                submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> Sending...';
+                submitBtn.disabled = true;
+
+                // Collect form data
+                const formData = new FormData(this);
+                const formObject = {};
+                formData.forEach((value, key) => {
+                    formObject[key] = value;
+                });
+
+                // Send to Formspree
+                fetch(this.action, {
+                    method: 'POST',
+                    body: formData,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.ok) {
+                        showToast('Success!', 'Your booking request has been sent successfully.', 'success');
+                        bookingForm.reset();
+                    } else {
+                        throw new Error('Network response was not ok');
+                    }
+                })
+                .catch(error => {
+                    showToast('Error!', 'There was a problem sending your booking request. Please try again.', 'error');
+                })
+                .finally(() => {
+                    // Reset button state
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                });
+            }
+        });
+    }
+});
+
+// Form validation function
+function validateForm() {
+    let isValid = true;
+    const requiredFields = document.querySelectorAll('[required]');
+    
+    requiredFields.forEach(field => {
+        if (!field.value.trim()) {
+            isValid = false;
+            field.classList.add('is-invalid');
+            
+            // Add error message
+            let errorDiv = field.nextElementSibling;
+            if (!errorDiv || !errorDiv.classList.contains('invalid-feedback')) {
+                errorDiv = document.createElement('div');
+                errorDiv.className = 'invalid-feedback';
+                field.parentNode.appendChild(errorDiv);
+            }
+            errorDiv.textContent = 'This field is required';
+        } else {
+            field.classList.remove('is-invalid');
+            const errorDiv = field.nextElementSibling;
+            if (errorDiv && errorDiv.classList.contains('invalid-feedback')) {
+                errorDiv.remove();
+            }
+        }
+    });
+
+    // Validate email format
+    const emailField = document.getElementById('email');
+    if (emailField && emailField.value.trim()) {
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailRegex.test(emailField.value.trim())) {
+            isValid = false;
+            emailField.classList.add('is-invalid');
+            let errorDiv = emailField.nextElementSibling;
+            if (!errorDiv || !errorDiv.classList.contains('invalid-feedback')) {
+                errorDiv = document.createElement('div');
+                errorDiv.className = 'invalid-feedback';
+                emailField.parentNode.appendChild(errorDiv);
+            }
+            errorDiv.textContent = 'Please enter a valid email address';
+        }
+    }
+
+    // Validate phone number
+    const phoneField = document.getElementById('phone');
+    if (phoneField && phoneField.value.trim()) {
+        const phoneRegex = /^\+?[\d\s-]{8,}$/;
+        if (!phoneRegex.test(phoneField.value.trim())) {
+            isValid = false;
+            phoneField.classList.add('is-invalid');
+            let errorDiv = phoneField.nextElementSibling;
+            if (!errorDiv || !errorDiv.classList.contains('invalid-feedback')) {
+                errorDiv = document.createElement('div');
+                errorDiv.className = 'invalid-feedback';
+                phoneField.parentNode.appendChild(errorDiv);
+            }
+            errorDiv.textContent = 'Please enter a valid phone number';
+        }
+    }
+
+    return isValid;
+}
+
+// Toast notification function
+function showToast(title, message, type = 'success') {
+    const toastEl = document.getElementById('downloadToast');
+    const toast = new bootstrap.Toast(toastEl);
+    const toastBody = toastEl.querySelector('.toast-body');
+    
+    // Set toast color based on type
+    toastEl.className = `toast align-items-center text-white border-0 bg-${type}`;
+    
+    // Update toast content
+    toastBody.innerHTML = `<strong>${title}</strong><br>${message}`;
+    
+    toast.show();
+}
+
+// Download function
+function startDownload() {
+    showToast('Download Started', 'Your download will begin shortly...', 'success');
+
+    setTimeout(() => {
+        const link = document.createElement('a');
+        link.href = "https://drive.google.com/drive/folders/1iwYmJteUnch_UVFLprFyeKK3GwDOgHZ2?usp=drive_link";
+        link.target = "_blank"; // Open in new tab
+        link.download = "booking-info.pdf";
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    }, 1000);
+}
+
+// Language switcher
+function changeLanguage(lang) {
+    const currentLang = document.getElementById('current-language');
+    if (currentLang) {
+        currentLang.textContent = lang.toUpperCase();
+    }
+    
+    // Update URL without page reload
+    const currentUrl = window.location.href;
+    const newUrl = currentUrl.split('?')[0] + '?lang=' + lang;
+    window.history.pushState({ lang: lang }, '', newUrl);
+}
+
+// Back to top button functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const backToTopButton = document.getElementById('back-to-top');
+    
+    if (backToTopButton) {
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.add('show');
+            } else {
+                backToTopButton.classList.remove('show');
+            }
+        });
+
+        backToTopButton.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    }
+});
+
+// Handle form field interactions
+document.addEventListener('DOMContentLoaded', function() {
+    // Add animation to form fields when focused
+    const formFields = document.querySelectorAll('.form-control');
+    formFields.forEach(field => {
+        field.addEventListener('focus', function() {
+            this.closest('.form-group').classList.add('focused');
+        });
+        
+        field.addEventListener('blur', function() {
+            if (!this.value) {
+                this.closest('.form-group').classList.remove('focused');
+            }
+        });
+        
+        // Initialize with focused class if field has value
+        if (field.value) {
+            field.closest('.form-group').classList.add('focused');
+        }
+    });
+
+    // Number input controls
+    const numberInputs = document.querySelectorAll('input[type="number"]');
+    numberInputs.forEach(input => {
+        input.addEventListener('keydown', function(e) {
+            // Allow only numbers, backspace, delete, and arrow keys
+            if (!((e.keyCode > 47 && e.keyCode < 58) || // numbers
+                  (e.keyCode > 95 && e.keyCode < 106) || // numpad
+                  e.keyCode === 8 || // backspace
+                  e.keyCode === 46 || // delete
+                  (e.keyCode >= 37 && e.keyCode <= 40))) { // arrows
+                e.preventDefault();
+            }
+        });
+    });
+});

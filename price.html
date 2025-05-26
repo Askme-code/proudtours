@@ -4,567 +4,834 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Proud Zanzibar Tours</title>
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- AOS Animation Library -->
+    <title>Pricing - Proud Zanzibar Tours</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="View our transparent pricing for Zanzibar tours, excursions, and transfers. Affordable rates for unforgettable experiences!">
+    <meta name="keywords" content="Zanzibar tour prices, transfer rates, excursion costs, Safari Blue price, Stone Town tour cost">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/img/fav/favarite icon.png" type="image/png">
+    
+    <!-- CSS Libraries -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-     <link rel="icon" href="assets/img/fav/favarite icon.png" type="image/png">
-    <!-- Slick Carousel -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
+    
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="price-style.css" />
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Custom Language Switcher Styles -->
     <style>
-        /* Enhanced Navigation Styles */
-        .navbar {
-            background-color: rgba(255, 255, 255, 0.95);
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-            padding: 15px 0;
+        /* Navigation Styles */
+        .main-navbar {
+            background: rgba(29, 28, 59, 0.98);
+            backdrop-filter: blur(10px);
             transition: all 0.3s ease;
-        }
-        
-        .navbar-brand {
-            font-family: 'Playfair Display', serif;
-            font-weight: 700;
-            font-size: 1.8rem;
-            color: #2c3e50;
-        }
-        
-        .navbar-brand:hover {
-            color: #3498db;
-        }
-        
-        .nav-item {
-            position: relative;
-            margin: 0 5px;
-        }
-        
-        .nav-link {
-            font-family: 'Poppins', sans-serif;
-            font-weight: 500;
-            color: #34495e;
-            padding: 8px 15px;
-            transition: all 0.3s ease;
-            border-radius: 4px;
-        }
-        
-        .nav-link:hover {
-            color: #3498db;
-            background-color: rgba(52, 152, 219, 0.1);
-            transform: translateY(-2px);
-        }
-        
-        .nav-item.active .nav-link {
-            color: #fff;
-            background-color: #3498db;
-        }
-        
-        .nav-item.active .nav-link:hover {
-            background-color: #2980b9;
-        }
-        
-        /* Animated underline effect */
-        .nav-item:not(.active) .nav-link::after {
-            content: '';
-            position: absolute;
-            width: 0;
-            height: 2px;
-            bottom: 0;
-            left: 50%;
-            background-color: #3498db;
-            transition: all 0.3s ease;
-        }
-        
-        .nav-item:not(.active) .nav-link:hover::after {
-            width: 80%;
-            left: 10%;
-        }
-        
-        /* Sidebar styles */
-        .sidebar-toggle {
             position: fixed;
-            top: 15px;
-            left: 15px;
-            z-index: 1051;
-            font-size: 1.8rem;
-            color: #fff;
-            background-color: #3498db;
-            padding: 8px 12px;
-            border-radius: 5px;
-            cursor: pointer;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
-            transition: all 0.3s ease;
-        }
-        
-        .sidebar-toggle:hover {
-            background-color: #2980b9;
-            transform: scale(1.05);
-        }
-
-        .sidebar {
-            position: fixed;
+            width: 100%;
             top: 0;
-            left: -260px;
-            width: 260px;
-            height: 100%;
-            background: #2c3e50;
-            color: #fff;
-            padding: 20px;
-            transition: all 0.3s ease;
-            z-index: 1050;
-            box-shadow: 2px 0 15px rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+            padding: 10px 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
         }
 
-        .sidebar.active {
-            left: 0;
-        }
-
-        .sidebar-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 30px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-            padding-bottom: 15px;
-        }
-
-        .sidebar-header h4 {
-            margin: 0;
-            font-family: 'Playfair Display', serif;
-            font-weight: 700;
-            font-size: 1.5rem;
-        }
-
-        .close-btn {
+        .navbar-brand {
+            color: #f5c039 !important;
+            font-weight: 600;
             font-size: 1.4rem;
-            cursor: pointer;
-            color: rgba(255, 255, 255, 0.7);
-            transition: all 0.3s ease;
-        }
-        
-        .close-btn:hover {
-            color: #fff;
-            transform: rotate(90deg);
+            padding: 0;
+            margin-right: 20px;
+            white-space: nowrap;
         }
 
-        .sidebar-menu {
-            list-style: none;
-            padding-left: 0;
+        .nav-logo {
+            width: 35px;
+            height: auto;
+            transition: transform 0.3s ease;
         }
 
-        .sidebar-menu li {
-            margin: 15px 0;
-            transition: all 0.3s ease;
-        }
-        
-        .sidebar-menu li:hover {
-            transform: translateX(5px);
+        .navbar-toggler {
+            border: none;
+            padding: 0;
+            width: 30px;
+            height: 30px;
+            position: relative;
+            margin-left: 10px;
+            background: transparent !important;
         }
 
-        .sidebar-menu li a {
-            color: rgba(255, 255, 255, 0.8);
-            text-decoration: none;
-            font-size: 1.1rem;
-            font-family: 'Poppins', sans-serif;
+        .navbar-toggler:focus {
+            box-shadow: none;
+            outline: none;
+        }
+
+        .toggler-icon {
             display: block;
-            padding: 8px 10px;
-            border-radius: 4px;
+            position: absolute;
+            height: 2px;
+            width: 100%;
+            background: #f5c039;
+            border-radius: 1px;
+            opacity: 1;
+            transition: .25s ease-in-out;
+        }
+
+        .top-bar {
+            margin-top: 0;
+            transform: rotate(0);
+        }
+
+        .middle-bar {
+            margin-top: 8px;
+            opacity: 1;
+        }
+
+        .bottom-bar {
+            margin-top: 16px;
+            transform: rotate(0);
+        }
+
+        .navbar-toggler.collapsed .top-bar {
+            margin-top: 0px;
+            transform: rotate(0);
+        }
+
+        .navbar-toggler.collapsed .middle-bar {
+            opacity: 1;
+            margin-top: 8px;
+        }
+
+        .navbar-toggler.collapsed .bottom-bar {
+            margin-top: 16px;
+            transform: rotate(0);
+        }
+
+        .navbar-toggler:not(.collapsed) .top-bar {
+            margin-top: 8px;
+            transform: rotate(45deg);
+        }
+
+        .navbar-toggler:not(.collapsed) .middle-bar {
+            opacity: 0;
+        }
+
+        .navbar-toggler:not(.collapsed) .bottom-bar {
+            margin-top: 8px;
+            transform: rotate(-45deg);
+        }
+
+        .nav-link {
+            color: #fff !important;
+            font-weight: 500;
+            padding: 8px 16px !important;
+            transition: all 0.3s ease;
+            position: relative;
+            font-size: 1rem;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: #f5c039 !important;
+        }
+
+        .dropdown-menu {
+            background: rgba(29, 28, 59, 0.98);
+            border: 1px solid rgba(245, 192, 57, 0.1);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            padding: 8px 0;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        .dropdown-item {
+            color: #fff;
+            padding: 8px 20px;
             transition: all 0.3s ease;
         }
 
-        .sidebar-menu li a:hover {
-            color: #fff;
-            background-color: rgba(255, 255, 255, 0.1);
+        .dropdown-item:hover {
+            background: rgba(245, 192, 57, 0.1);
+            color: #f5c039;
         }
 
-        @media (min-width: 992px) {
-            .sidebar,
-            .sidebar-toggle {
-                display: none;
+        /* Language Switcher Reset and Core Styles */
+        .gtranslate_wrapper,
+        .gtranslate_wrapper * {
+            box-sizing: border-box !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        /* Main Container */
+        body > .gtranslate_wrapper {
+            position: fixed !important;
+            right: 30px !important;
+            top: 180px !important;
+            z-index: 9999 !important;
+            background: rgba(29, 28, 59, 0.98) !important;
+            padding: 12px !important;
+            border-radius: 15px !important;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3) !important;
+            border: 2px solid #f5c039 !important;
+            min-width: 120px !important;
+            opacity: 0.95 !important;
+            transition: all 0.3s ease !important;
+            backdrop-filter: blur(10px) !important;
+        }
+
+        body > .gtranslate_wrapper:hover {
+            opacity: 1 !important;
+            transform: translateY(-2px) !important;
+            box-shadow: 0 6px 25px rgba(0, 0, 0, 0.4) !important;
+        }
+
+        /* Switcher Container */
+        body > .gtranslate_wrapper .gt_float_switcher {
+            opacity: 1 !important;
+            transition: all 0.3s ease !important;
+            border-radius: 12px !important;
+            overflow: hidden !important;
+            background: transparent !important;
+            min-width: 100px !important;
+            padding: 5px !important;
+            display: flex !important;
+            flex-direction: column !important;
+            gap: 5px !important;
+        }
+
+        /* Language Items */
+        body > .gtranslate_wrapper .gt_float_switcher .gt_selected,
+        body > .gtranslate_wrapper .gt_float_switcher .gt_option {
+            display: flex !important;
+            align-items: center !important;
+            padding: 5px !important;
+            border-radius: 8px !important;
+            cursor: pointer !important;
+            transition: all 0.2s ease !important;
+        }
+
+        /* Selected Language */
+        body > .gtranslate_wrapper .gt_float_switcher .gt_selected {
+            background: rgba(245, 192, 57, 0.2) !important;
+        }
+
+        /* Language Options */
+        body > .gtranslate_wrapper .gt_float_switcher .gt_option:hover {
+            background: rgba(245, 192, 57, 0.1) !important;
+        }
+
+        /* Flag Images */
+        body > .gtranslate_wrapper .gt_float_switcher img {
+            width: 24px !important;
+            height: 24px !important;
+            border-radius: 50% !important;
+            margin: 4px !important;
+            border: 2px solid rgba(245, 192, 57, 0.3) !important;
+            transition: all 0.3s ease !important;
+            object-fit: cover !important;
+        }
+
+        body > .gtranslate_wrapper .gt_float_switcher img:hover {
+            transform: scale(1.1) !important;
+            border-color: #f5c039 !important;
+        }
+
+        /* Mobile Styles */
+        @media (max-width: 991.98px) {
+            body > .gtranslate_wrapper {
+                top: auto !important;
+                bottom: 120px !important;
+                right: 20px !important;
+                transform: scale(0.9) !important;
+                padding: 10px !important;
+            }
+
+            body > .gtranslate_wrapper .gt_float_switcher img {
+                width: 20px !important;
+                height: 20px !important;
+            }
+
+            body > .gtranslate_wrapper:hover {
+                transform: scale(0.9) translateY(-5px) !important;
             }
         }
-        
-        /* Price section spacing fix */
-        .price-section {
-            margin-top: 100px;
-            padding-top: 30px;
+
+        /* Small Mobile Adjustments */
+        @media (max-width: 575.98px) {
+            body > .gtranslate_wrapper {
+                bottom: 100px !important;
+                right: 15px !important;
+                transform: scale(0.85) !important;
+            }
+        }
+
+        /* Additional page-specific styles */
+        .pricing-header {
+            background: linear-gradient(rgba(29, 28, 59, 0.8), rgba(29, 28, 59, 0.8)), 
+                        url('assets/img/tour/Stone_Town_01.jpg') center/cover no-repeat;
+            color: white;
+            padding: 100px 0;
+            margin-top: 76px;
+        }
+
+        .pricing-table th {
+            background-color: var(--primary-color);
+            color: white;
+            font-weight: 500;
+        }
+
+        .pricing-table tr:hover {
+            background-color: rgba(245, 192, 57, 0.1);
+        }
+
+        .price-tag {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .pricing-block {
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .pricing-title {
+            padding: 1.5rem;
+            margin: 0;
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .table-container {
+            padding: 1.5rem;
+        }
+
+        .price-notes {
+            background: linear-gradient(45deg, var(--primary-color), #2a2952);
+            color: white;
+            border-radius: 15px;
+            padding: 2rem;
+        }
+
+        .price-notes ul li {
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .price-notes ul li:before {
+            content: "✓";
+            margin-right: 10px;
+            color: var(--secondary-color);
+        }
+
+        .btn-book {
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-book:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(245, 192, 57, 0.3);
         }
     </style>
+
+    <!-- GTranslate Settings -->
+    <script>
+        window.gtranslateSettings = {
+            "default_language": "en",
+            "languages": ["en", "sw", "fr", "it", "es", "de", "nl", "pt", "ru", "ar"],
+            "wrapper_selector": ".gtranslate_wrapper",
+            "flag_size": 32,
+            "flag_style": "3d",
+            "float_switcher_open_direction": "bottom",
+            "switcher_horizontal_position": "right",
+            "switcher_vertical_position": "top",
+            "switcher_text_color": "#f5c039",
+            "switcher_arrow_color": "#f5c039",
+            "switcher_border_color": "#f5c039",
+            "switcher_background_color": "#1d1c3b",
+            "switcher_background_shadow_color": "#1d1c3b",
+            "switcher_background_hover_color": "#2f2e5a",
+            "dropdown_text_color": "#f5c039",
+            "dropdown_hover_color": "#2f2e5a",
+            "dropdown_background_color": "#1d1c3b"
+        };
+    </script>
+    <script src="https://cdn.gtranslate.net/widgets/latest/float.js" defer></script>
 </head>
 
 <body>
-    <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+    <!-- Modern Navigation -->
+    <nav class="navbar navbar-expand-lg main-navbar">
         <div class="container">
-            <a class="navbar-brand" href="#">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="assets/img/fav/favarite icon.png" alt="Logo" class="nav-logo me-2">
                 <span class="brand-text">Proud Zanzibar Tours</span>
             </a>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive"
-                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
+            
+            <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="toggler-icon top-bar"></span>
+                <span class="toggler-icon middle-bar"></span>
+                <span class="toggler-icon bottom-bar"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ml-auto">
-                    <li class="nav-item active">
-                        <a class="nav-link" href="#">
-                            <i class="fas fa-home mr-1"></i> Home
-                            <span class="sr-only">(current)</span>
-                        </a>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Tours</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="index.html#about">About</a></li>
+                            <li><a class="dropdown-item" href="index.html#tours">Tours</a></li>
+                            <li><a class="dropdown-item" href="index.html#safaris">Safaris</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="nearby-tours.html">Nearby Tours</a></li>
+                        </ul>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#about">
-                            <i class="fas fa-info-circle mr-1"></i> About
-                        </a>
+                        <a class="nav-link" href="index.html#testimonials">Testimonials</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#tours">
-                            <i class="fas fa-route mr-1"></i> Tours
-                        </a>
+                        <a class="nav-link" href="gallery.html">Gallery</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#safaris">
-                            <i class="fas fa-tree mr-1"></i> Safaris
-                        </a>
+                        <a class="nav-link active" href="price.html">Prices</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="nearby-tours.html">
-                            <i class="fas fa-map-marker-alt mr-1"></i> Nearby Tours
-                        </a>
+                        <a class="nav-link" href="booking.html">Book Now</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#testimonials">
-                            <i class="fas fa-comment mr-1"></i> Testimonials
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="gallery.html">
-                            <i class="fas fa-images mr-1"></i> Gallery
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="booking.html">
-                            <i class="fas fa-calendar-check mr-1"></i> Book a Tour
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact">
-                            <i class="fas fa-envelope mr-1"></i> Contact
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="price.html">
-                            <i class="fas fa-tag mr-1"></i> Price
-                        </a>
+                        <a class="nav-link" href="index.html#contact">Contact</a>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
 
-   
-        <!-- Tour Price Table -->
-        <div class="table-responsive" data-aos="zoom-in">
-            <table class="table table-bordered table-hover shadow-sm table-style">
-                <thead class="thead-dark">
-                    <tr>
-                        <th>Tour Package</th>
-                        <th>Sharing Price</th>
-                        <th>Private 1–2 pax</th>
-                        <th>Private 3–5 pax</th>
-                        <th>Private 6–15 pax</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr><td>Prison Island & Nakupenda Sandbank</td><td>$65 pp</td><td>$255</td><td>$420</td><td>$755</td></tr>
-                    <tr><td>Spice Farms & Stone Town</td><td>-</td><td>$135</td><td>$210</td><td>$370</td></tr>
-                    <tr><td>Stone Town, Prison Island & Nakupenda</td><td>-</td><td>$275</td><td>$438</td><td>$785</td></tr>
-                    <tr><td>Mnemba Island (Snorkeling)</td><td>$50 pp</td><td>$255</td><td>$420</td><td>$550</td></tr>
-                    <tr><td>Luxury Safari Blue Zanzibar</td><td>$95 pp</td><td>$275</td><td>$450</td><td>$780</td></tr>
-                    <tr><td>Jozani Forest National Park</td><td>-</td><td>$155</td><td>$320</td><td>$450</td></tr>
-                    <tr><td>Jozani Forest, Swahili Caves & Rock Restaurant</td><td>-</td><td>$260</td><td>$450</td><td>$650</td></tr>
-                    <tr><td>Village Tour</td><td>-</td><td>$155</td><td>$230</td><td>$450</td></tr>
-                    <tr><td>Natural Aquarium</td><td>-</td><td>$115</td><td>$210</td><td>$350</td></tr>
-                    <tr><td>Sunset Cruises</td><td>$25 pp</td><td>$300</td><td>$410</td><td>$655</td></tr>
-                </tbody>
-            </table>
-        </div>
-        
-        <section class="mt-5">
-            <h2 class="text-center mb-4">Safari Packages Overview</h2>
-            <div class="table-responsive">
-                <table class="table table-bordered table-striped table-hover shadow">
-                    <thead class="table-info text-center">
-                        <tr>
-                            <th>Destination</th>
-                            <th>Departure & Return</th>
-                            <th>Activities</th>
-                            <th>Included</th>
-                            <th>Excluded</th>
-                            <th>Price</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><strong>Selous Day Safari</strong></td>
-                            <td>Zanzibar 06:00 / 07:35 → Return 16:00–17:00</td>
-                            <td>Game drives in Selous Game Reserve</td>
-                            <td>Flight, open-sided vehicle, lunch, soft drinks, park fees, guide</td>
-                            <td>Tips, insurance, souvenirs, private transfers, visas</td>
-                            <td>
-                                Adult: $500<br>
-                                Children 1–2 yrs: Free<br>
-                                Children 3–11 yrs: $400<br>
-                                <span class="text-info">Private game drive +$200</span>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td><strong>Serengeti Adventure</strong></td>
-                            <td>Arusha 05:30 → Return 17:30</td>
-                            <td>Full-day game drive in Serengeti National Park</td>
-                            <td>Transport, lunch, soft drinks, park fees, guide</td>
-                            <td>Accommodation, tips, travel insurance</td>
-                            <td>
-                                Adult: $600<br>
-                                Children 1–2 yrs: Free<br>
-                                Children 3–11 yrs: $450
-                            </td>
-                        </tr>
-                        <tr>
-                            <td><strong>Ngorongoro Crater Safari</strong></td>
-                            <td>Arusha 06:00 → Return 18:00</td>
-                            <td>Crater tour & wildlife spotting</td>
-                            <td>4x4 vehicle, crater fees, lunch, drinks, guide</td>
-                            <td>Tips, insurance, extra excursions</td>
-                            <td>
-                                Adult: $550<br>
-                                Children 1–2 yrs: Free<br>
-                                Children 3–11 yrs: $420
-                            </td>
-                        </tr>
-                        <tr>
-                            <td><strong>Kilimanjaro Trek (Day Hike)</strong></td>
-                            <td>Moshi 07:00 → Return 18:00</td>
-                            <td>Day hike on Marangu route, rainforest trek</td>
-                            <td>Guide, lunch, park fees, water</td>
-                            <td>Tips, gear rental, insurance</td>
-                            <td>
-                                Adult: $300<br>
-                                Children: $250
-                            </td>
-                        </tr>
-                        <tr>
-                            <td><strong>Mount Meru Trek (1 Day)</strong></td>
-                            <td>Arusha 07:00 → Return 17:30</td>
-                            <td>Guided nature hike, birdwatching, wildlife views</td>
-                            <td>Guide, lunch, park fees, transport</td>
-                            <td>Tips, gear rental, overnight stay</td>
-                            <td>
-                                Adult: $280<br>
-                                Children: $220
-                            </td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
-        <br><br>
-    </div>
-
-    <br>
-        <!-- Booking Info Download Section -->
-<div class="container my-5">
-  <div class="row justify-content-center">
-    <div class="col-md-8">
-      <div class="card shadow rounded-4 border-0">
-        <div class="card-body text-center py-5">
-          <h4 class="card-title mb-3">Need Booking Information?</h4>
-          <p class="card-text mb-4">
-            Click below to download the booking information document directly.
-          </p>
-          <button onclick="startDownload()"
-                  class="btn btn-lg btn-primary px-4 shadow-sm">
-            📄 Download Booking Info
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- Toast Message -->
-<div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1100;">
-  <div id="downloadToast" class="toast align-items-center text-white bg-success border-0" role="alert">
-    <div class="d-flex">
-      <div class="toast-body">
-        ✅ Your download begins soon!<br>Thank you for booking with us.
-      </div>
-      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
-    </div>
-  </div>
-</div>
-
-  <!-- Footer -->
-    <footer class="py-5 bg-dark text-white">
+    <!-- Page Header -->
+    <header class="pricing-header">
         <div class="container">
-            <div class="row">
-                <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
-                    <h4 class="footer-title">Proud Zanzibar Tours</h4>
-                    <p>Providing unforgettable experiences in Zanzibar and Tanzania since 2010.</p>
-                    <div class="social-icons">
-                        <a href="https://www.facebook.com/zansuletourandsafaris" target="_blank"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://www.instagram.com/selengofm" target="_blank"><i class="fab fa-instagram"></i></a>
-                        <a href="https://wa.me/255772408250" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-4 mb-3" data-aos="fade-up">Our Pricing</h1>
+                    <p class="lead" data-aos="fade-up" data-aos-delay="100">Transparent pricing for all our services. Book with confidence!</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section py-5">
+        <div class="container">
+            <!-- Excursions Table -->
+            <div class="pricing-block mb-5" data-aos="fade-up">
+                <h3 class="pricing-title">🏝️ Zanzibar Excursions</h3>
+                <div class="table-container">
+                    <div class="table-responsive">
+                        <table class="table table-hover pricing-table">
+                            <thead>
+                                <tr>
+                                    <th>Excursion</th>
+                                    <th>Duration</th>
+                                    <th>1 Person</th>
+                                    <th>2–6 People</th>
+                                    <th class="text-center">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Stone Town Tour</strong></td>
+                                    <td>5 hrs</td>
+                                    <td class="price-tag">$35</td>
+                                    <td class="price-tag">$25</td>
+                                    <td class="text-center">
+                                        <a href="booking.html" class="btn btn-sm btn-outline-primary btn-book">
+                                            <i class="fas fa-calendar-check me-1"></i> Book
+                                        </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Prison Island</td>
+                                    <td>6 hrs</td>
+                                    <td>$45</td>
+                                    <td>$35</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Spice Tour</td>
+                                    <td>3 hrs</td>
+                                    <td>$35</td>
+                                    <td>$25</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Snorkeling at Bawe Island</td>
+                                    <td>5 hrs</td>
+                                    <td>$78</td>
+                                    <td>$60</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Snorkeling at Tumbatu Island</td>
+                                    <td>5 hrs</td>
+                                    <td>$70</td>
+                                    <td>$55</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Masai World Sunset Cruise (Nungwi/Stone Town)</td>
+                                    <td>3 hrs</td>
+                                    <td>$65</td>
+                                    <td>$55</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Masai World Sunset Cruise (Nungwi/Stone Town)</td>
+                                    <td>6 hrs</td>
+                                    <td>$70</td>
+                                    <td>$60</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Local Experience</td>
+                                    <td>3 hrs</td>
+                                    <td>$70</td>
+                                    <td>$55</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Jozani Forest</td>
+                                    <td>2 hrs</td>
+                                    <td>$70</td>
+                                    <td>$55</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Kuza Cave</td>
+                                    <td>3 hrs</td>
+                                    <td>$70</td>
+                                    <td>$55</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Nakupenda Island</td>
+                                    <td>Half day</td>
+                                    <td>$78</td>
+                                    <td>$60</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Dolphin Tour</td>
+                                    <td>3 hrs</td>
+                                    <td>$75</td>
+                                    <td>$60</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Swimming with Sea Turtles</td>
+                                    <td>5 hrs</td>
+                                    <td>$70</td>
+                                    <td>$60</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Mnemba Island</td>
+                                    <td>Half day</td>
+                                    <td>$78</td>
+                                    <td>$65</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Safari Blue</td>
+                                    <td>Full day</td>
+                                    <td>$80</td>
+                                    <td>$65</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Pungume Island</td>
+                                    <td>Full day</td>
+                                    <td>$85</td>
+                                    <td>$70</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Maalum Cave</td>
+                                    <td>Half day</td>
+                                    <td>$78</td>
+                                    <td>$65</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Local Sailing Experience</td>
+                                    <td>Half day</td>
+                                    <td>$75</td>
+                                    <td>$60</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Blue Lagoon</td>
+                                    <td>Half day</td>
+                                    <td>$75</td>
+                                    <td>$60</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>The Hidden Paradise</td>
+                                    <td>Full day</td>
+                                    <td>$80</td>
+                                    <td>$65</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
                     </div>
                 </div>
-                <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
-                    <h5 class="footer-title">Quick Links</h5>
-                    <ul class="footer-links">
-                        <li><a href="#">Home</a></li>
-                        <li><a href="https://resume-woad-three.vercel.app/">About Developer</a></li>
-                        <li><a href="#tours">Zanzibar Tours</a></li>
-                        <li><a href="#safaris">Tanzania Safaris</a></li>
-                        <li><a href="gallery.html">Gallery</a></li>
-                        <li><a href="booking.html">Book a Tour</a></li>
-                        <li><a href="#contact">Contact Us</a></li>
+            </div>
+
+            <!-- Transfers Table -->
+            <div class="pricing-block mb-5" data-aos="fade-up">
+                <h3 class="pricing-title">🚐 Zanzibar Transfers</h3>
+                <div class="table-container">
+                    <div class="table-responsive">
+                        <table class="table table-hover pricing-table">
+                            <thead>
+                                <tr>
+                                    <th>Route</th>
+                                    <th>Price (Per Vehicle)</th>
+                                    <th class="text-center">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Airport to Stone Town</strong></td>
+                                    <td class="price-tag">$25</td>
+                                    <td class="text-center">
+                                        <a href="booking.html" class="btn btn-sm btn-outline-primary btn-book">
+                                            <i class="fas fa-calendar-check me-1"></i> Book
+                                        </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Stone Town to North Coast</td>
+                                    <td>$40</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Stone Town to South Coast</td>
+                                    <td>$40</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Stone Town to East Coast</td>
+                                    <td>$40</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>Airport to North/East/South Coast</td>
+                                    <td>$45</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>North Coast to West Coast</td>
+                                    <td>$40</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>North Coast to East Coast</td>
+                                    <td>$80</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                                <tr>
+                                    <td>North Coast to South Coast</td>
+                                    <td>$90</td>
+                                    <td><a href="booking.html" class="btn btn-sm btn-outline-primary">Book</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Price Notes -->
+            <div class="price-notes mt-5" data-aos="fade-up">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <h4 class="mb-4">📝 Important Information</h4>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <ul class="list-unstyled mb-0">
+                                    <li>All prices are in USD or TZS</li>
+                                    <li>Group discounts available for 6+ people</li>
+                                    <li>Children under 5 years travel free</li>
+                                    <li>Prices include guide and transport (like boatings)</li>
+                                    <li> Hotel pickup and drop-off transfer cost is not included, if you need this service,please add to your booking</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <ul class="list-unstyled mb-0">
+                                    <li>All entrance fees included</li>
+                                    <li>Custom packages available</li>
+                                    <li>Peak season rates may vary</li>
+                                    <li>Refreshments included</li>
+                                    <li>for any other information,please contact us</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Call to Action -->
+            <div class="text-center mt-5" data-aos="fade-up">
+                <h4 class="mb-4">Ready to Experience Zanzibar?</h4>
+                <a href="booking.html" class="btn btn-primary btn-lg px-4">
+                    <i class="fas fa-calendar-check me-2"></i>Book Your Adventure
+                </a>
+                <a href="index.html#contact" class="btn btn-outline-primary btn-lg px-4 ms-2">
+                    <i class="fas fa-envelope me-2"></i>Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Company Info -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-content">
+                        <h4 class="footer-title">Proud Zanzibar Tours</h4>
+                        <p class="mb-4">Your trusted partner for unforgettable experiences in Zanzibar and Tanzania since 2010.</p>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/zansuletourandsafaris" target="_blank" class="social-link">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://www.instagram.com/selengofm" target="_blank" class="social-link">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://wa.me/255772408250" target="_blank" class="social-link">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="mailto:info@proudzanzibartours.com" class="social-link">
+                                <i class="far fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title">Contact Info</h5>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            
+                            <span>Stone Town, Zanzibar, Tanzania</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <span>
+                                <a href="tel:+255772408250">+255 772 408 250</a><br>
+                                <a href="tel:+255782064800">+255 782 064 800</a>
+                            </span>
+                        </li>
+                        <li>
+                            <i class="far fa-envelope"></i>
+                            <span>
+                                <a href="mailto:info@proudzanzibartours.com">info@proudzanzibartours.com</a>
+                            </span>
+                        </li>
                     </ul>
                 </div>
-                <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
-                    <h5 class="footer-title">Contact Us</h5>
+
+                <!-- Quick Links -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title">Quick Links</h5>
                     <ul class="footer-links">
-                        <li><i class="fas fa-envelope mr-2"></i><a href="mailto:selemansefm8080@gmail.com">selemansefm8080@gmail.com</a></li>
-                        <li><i class="fab fa-facebook-f mr-2"></i><a href="https://www.facebook.com/zansuletourandsafaris" target="_blank">zansule tour & safaris</a></li>
-                        <li><i class="fas fa-phone mr-2"></i><a href="tel:+255772408250">0772408250</a> / <a href="tel:+255782064800">0782064800</a></li>
-                        <li><i class="fab fa-whatsapp mr-2"></i><a href="https://wa.me/255772408250" target="_blank">WhatsApp Chat</a></li>
-                        <li><i class="fab fa-instagram mr-2"></i><a href="https://www.instagram.com/selengofm" target="_blank">@selengofm</a></li>
-                        <li><i class="fas fa-map-marker-alt mr-2"></i>Stone Town, Zanzibar, Tanzania</li>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#tours">Tours</a></li>
+                        <li><a href="index.html#safaris">Safaris</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
                     </ul>
                 </div>
             </div>
-            <hr class="my-4 bg-light opacity-25">
-          <div class="text-center">
-    <p class="mb-0">
-        Designed by 
-        <a href="mailto:kimumilangali@gmail.com">Milangali Kimu</a>
-    </p>
- <p class="mb-0">&copy; 2025 Proud Zanzibar Tours. All rights reserved.</p>
-</div>
 
+            <hr class="footer-divider">
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                       
+                        <p class="mb-0">© 2025 Proud Zanzibar Tours. All rights reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <p class="mb-0">
+                            Designed by <a href="mailto:kimumilangali@gmail.com" class="text-white">Milangali Kimu</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
         </div>
     </footer>
 
     <!-- Back to Top Button -->
-    <div id="back-to-top">
+    <button id="back-to-top" class="back-to-top" aria-label="Back to Top">
         <i class="fas fa-arrow-up"></i>
-    </div>
+    </button>
 
-    <!-- Fixed WhatsApp Button -->
-    <a href="https://wa.me/255772408250" class="whatsapp-float" target="_blank">
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/255772408250" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
         <i class="fab fa-whatsapp"></i>
         <span class="whatsapp-text">Chat with us</span>
     </a>
 
-    <!-- Mobile Bottom Navigation -->
-    <div class="mobile-bottom-nav">
-        <a href="#" class="mobile-nav-item active">
-            <i class="fas fa-home"></i>
-            <span>Home</span>
-        </a>
-        <a href="#tours" class="mobile-nav-item">
-            <i class="fas fa-umbrella-beach"></i>
-            <span>Tours</span>
-        </a>
-        <a href="nearby-tours.html" class="mobile-nav-item">
-            <i class="fas fa-map-marker-alt"></i>
-            <span>Nearby</span>
-        </a>
-        <a href="booking.html" class="mobile-nav-item">
-            <i class="fas fa-calendar-check"></i>
-            <span>Book</span>
-        </a>
-        <a href="#contact" class="mobile-nav-item">
-            <i class="fas fa-envelope"></i>
-            <span>Contact</span>
-        </a>
-    </div>
-
-    <!-- Bootstrap core JavaScript -->
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-    <!-- Slick Carousel -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
-    <!-- AOS Animation Library -->
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <!-- Custom JavaScript -->
-    <script src="script.js"></script>
+
+    <!-- Initialize Scripts -->
     <script>
-        // Initialize AOS animation library
+        // Initialize AOS
         AOS.init({
             duration: 800,
             easing: 'ease-in-out',
-            once: true
+            once: true,
+            mirror: false
         });
-        
-        // Toggle sidebar function
-        function toggleSidebar() {
-            document.getElementById("sidebar").classList.toggle("active");
-        }
-        
-        // Download function
-        function startDownload() {
-            // Show the toast message
-            const toastEl = document.getElementById('downloadToast');
-            const toast = new bootstrap.Toast(toastEl);
-            toast.show();
 
-            // Trigger the download after a short delay
-            setTimeout(() => {
-                const link = document.createElement('a');
-                link.href = "https://drive.google.com/uc?export=download&id=1XkrNICPYnoz5YwLiPthI5BLOkIWwhxWt";
-                link.download = "booking-info.pdf";
-                document.body.appendChild(link);
-                link.click();
-                document.body.removeChild(link);
-            }, 1000);
-        }
-        
-        // Shrink navbar on scroll
+        // Back to Top Button
         $(window).scroll(function() {
-            if ($(document).scrollTop() > 50) {
-                $('.navbar').addClass('shrink');
+            if ($(this).scrollTop() > 100) {
+                $('#back-to-top').fadeIn();
             } else {
-                $('.navbar').removeClass('shrink');
+                $('#back-to-top').fadeOut();
+            }
+        });
+
+        $('#back-to-top').click(function() {
+            $('html, body').animate({scrollTop : 0}, 800);
+            return false;
+        });
+
+        // Navbar Scroll Effect
+        $(window).scroll(function() {
+            if ($(this).scrollTop() > 50) {
+                $('.main-navbar').addClass('scrolled');
+            } else {
+                $('.main-navbar').removeClass('scrolled');
             }
         });
     </script>
-
-        <!-- Toast Script -->
-<script>
-    function startDownload() {
-  // Show the toast message
-  const toastEl = document.getElementById('downloadToast');
-  const toast = new bootstrap.Toast(toastEl);
-  toast.show();
-
-  // Trigger the download after a short delay
-  setTimeout(() => {
-    const link = document.createElement('a');
-    link.href = "https://drive.google.com/uc?export=download&id=1XkrNICPYnoz5YwLiPthI5BLOkIWwhxWt";  // New direct download link
-    link.download = "booking-info.pdf";  // Optional: give file a name (adjust if necessary)
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-  }, 1000); // Delay to let user see the message
-}
-
-</script>
 </body>
-
 </html>

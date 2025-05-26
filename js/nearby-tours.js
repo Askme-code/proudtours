@@ -6,8 +6,7 @@ const tourLocations = [
     location: "Stone Town, Zanzibar",
     coordinates: { lat: -6.1631, lng: 39.1885 },
     description: "Walk through the UNESCO World Heritage site and explore the rich history and culture of Zanzibar.",
-    image:
-      "https://images.unsplash.com/photo-1489493585363-d69421e0edd3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: "assets/img/tour/Stone_Town_01.jpg",
     price: 45,
     type: "Cultural",
     duration: "3-4 hours",
@@ -18,8 +17,7 @@ const tourLocations = [
     location: "Fumba, Zanzibar",
     coordinates: { lat: -6.3167, lng: 39.2667 },
     description: "Experience the ultimate sea adventure with snorkeling, swimming, and a delicious seafood lunch.",
-    image:
-      "https://images.unsplash.com/photo-1589664810433-136a8ae7c0d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: "assets/img/tour/safari_blue_in_zanzibar.jpg",
     price: 65,
     type: "Water",
     duration: "Full day",
@@ -30,8 +28,7 @@ const tourLocations = [
     location: "Changuu Island, Zanzibar",
     coordinates: { lat: -6.1167, lng: 39.1667 },
     description: "Explore the historic Prison Island and meet the giant tortoises while enjoying crystal clear waters.",
-    image:
-      "https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: "assets/img/tour/prison island tour.jpg",
     price: 50,
     type: "Wildlife",
     duration: "Half day",
@@ -43,8 +40,7 @@ const tourLocations = [
     coordinates: { lat: -6.0667, lng: 39.25 },
     description:
       "Discover why Zanzibar is known as the Spice Island with a guided tour through aromatic spice plantations.",
-    image:
-      "https://images.unsplash.com/photo-1523805009345-7448845a9e53?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: "assets/img/tour/spice tour.jpg",
     price: 40,
     type: "Cultural",
     duration: "3-4 hours",
@@ -55,8 +51,7 @@ const tourLocations = [
     location: "Jozani, Zanzibar",
     coordinates: { lat: -6.2333, lng: 39.4167 },
     description: "Visit the home of the rare Red Colobus monkeys and explore the lush mangrove forest ecosystem.",
-    image:
-      "https://images.unsplash.com/photo-1544535830-9df3f56fff6a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: "assets/img/tour/jozani forest.jpg",
     price: 45,
     type: "Nature",
     duration: "2-3 hours",
@@ -67,8 +62,7 @@ const tourLocations = [
     location: "Nungwi, Zanzibar",
     coordinates: { lat: -5.7264, lng: 39.2987 },
     description: "Visit the turtle conservation sanctuary in Nungwi and swim with these magnificent creatures.",
-    image:
-      "https://images.unsplash.com/photo-1591025207163-942350e47db2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: "assets/img/tour/sea turtle nungwi.jpg",
     price: 55,
     type: "Wildlife",
     duration: "Half day",
@@ -79,8 +73,7 @@ const tourLocations = [
     location: "Kizimkazi, Zanzibar",
     coordinates: { lat: -6.4333, lng: 39.4667 },
     description: "Swim with dolphins in their natural habitat and enjoy the beautiful southern beaches of Zanzibar.",
-    image:
-      "https://images.unsplash.com/photo-1516426122078-c23e76319801?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: "assets/img/tour/Dolphin tour.jpg",
     price: 60,
     type: "Wildlife",
     duration: "Half day",
@@ -92,8 +85,7 @@ const tourLocations = [
     coordinates: { lat: -5.8167, lng: 39.3833 },
     description:
       "Explore the vibrant underwater world of the Blue Lagoon with its colorful coral reefs and marine life.",
-    image:
-      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: "assets/img/tour/Mnemba-island-1030x405.png",
     price: 55,
     type: "Water",
     duration: "Half day",
@@ -104,8 +96,7 @@ const tourLocations = [
     location: "Stone Town, Zanzibar",
     coordinates: { lat: -6.15, lng: 39.1667 },
     description: "Visit the stunning Nakupenda sandbank that appears during low tide and enjoy a seafood BBQ lunch.",
-    image:
-      "https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: "assets/img/tour/nakupenda_love_island.jpg",
     price: 50,
     type: "Beach",
     duration: "Full day",
@@ -116,8 +107,7 @@ const tourLocations = [
     location: "Paje, Zanzibar",
     coordinates: { lat: -6.2667, lng: 39.5333 },
     description: "Experience the beautiful white sand beach of Paje, perfect for kitesurfing and relaxation.",
-    image:
-      "https://images.unsplash.com/photo-1589664810433-136a8ae7c0d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
+    image: "assets/img/tour/paje beach.jpeg",
     price: 0,
     type: "Beach",
     duration: "Full day",
