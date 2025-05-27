@@ -5,51 +5,185 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Book a Tour - Proud Zanzibar Tours</title>
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Flatpickr Date Picker -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
-    <!-- AOS Animation Library -->
+    
+    <!-- CSS Libraries -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" rel="stylesheet">
+    
+    <!-- Favicon -->
     <link rel="icon" href="assets/img/fav/favarite icon.png" type="image/png">
-
-
-    <!-- Bootstrap JS and Popper.js (required for toast) -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
+    
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="main.css">
     <link rel="stylesheet" href="booking.css">
+
+    <!-- Custom Language Switcher Styles -->
+    <style>
+        /* Language Switcher Reset and Core Styles */
+        .gtranslate_wrapper,
+        .gtranslate_wrapper * {
+            box-sizing: border-box !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        /* Main Container */
+        body > .gtranslate_wrapper {
+            position: fixed !important;
+            right: 30px !important;
+            top: 180px !important;
+            z-index: 9999 !important;
+            background: rgba(29, 28, 59, 0.98) !important;
+            padding: 12px !important;
+            border-radius: 15px !important;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3) !important;
+            border: 2px solid #f5c039 !important;
+            min-width: 120px !important;
+            opacity: 0.95 !important;
+            transition: all 0.3s ease !important;
+            backdrop-filter: blur(10px) !important;
+        }
+
+        body > .gtranslate_wrapper:hover {
+            opacity: 1 !important;
+            transform: translateY(-2px) !important;
+            box-shadow: 0 6px 25px rgba(0, 0, 0, 0.4) !important;
+        }
+
+        /* Switcher Container */
+        body > .gtranslate_wrapper .gt_float_switcher {
+            opacity: 1 !important;
+            transition: all 0.3s ease !important;
+            border-radius: 12px !important;
+            overflow: hidden !important;
+            background: transparent !important;
+            min-width: 100px !important;
+            padding: 5px !important;
+            display: flex !important;
+            flex-direction: column !important;
+            gap: 5px !important;
+        }
+
+        /* Language Items */
+        body > .gtranslate_wrapper .gt_float_switcher .gt_selected,
+        body > .gtranslate_wrapper .gt_float_switcher .gt_option {
+            display: flex !important;
+            align-items: center !important;
+            padding: 5px !important;
+            border-radius: 8px !important;
+            cursor: pointer !important;
+            transition: all 0.2s ease !important;
+        }
+
+        /* Selected Language */
+        body > .gtranslate_wrapper .gt_float_switcher .gt_selected {
+            background: rgba(245, 192, 57, 0.2) !important;
+        }
+
+        /* Language Options */
+        body > .gtranslate_wrapper .gt_float_switcher .gt_option:hover {
+            background: rgba(245, 192, 57, 0.1) !important;
+        }
+
+        /* Flag Images */
+        body > .gtranslate_wrapper .gt_float_switcher img {
+            width: 24px !important;
+            height: 24px !important;
+            border-radius: 50% !important;
+            margin: 4px !important;
+            border: 2px solid rgba(245, 192, 57, 0.3) !important;
+            transition: all 0.3s ease !important;
+            object-fit: cover !important;
+        }
+
+        body > .gtranslate_wrapper .gt_float_switcher img:hover {
+            transform: scale(1.1) !important;
+            border-color: #f5c039 !important;
+        }
+
+        /* Enhanced Form Styles */
+        .form-control:focus {
+            box-shadow: 0 0 0 0.2rem rgba(245, 192, 57, 0.25);
+            border-color: var(--primary-color);
+        }
+
+        .form-section {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .form-section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .booking-form-container {
+            background: linear-gradient(145deg, #ffffff, #f8f9fa);
+        }
+
+        .btn-primary {
+            background: linear-gradient(45deg, var(--primary-color), #e5c158);
+            border: none;
+            box-shadow: 0 4px 15px rgba(245, 192, 57, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(245, 192, 57, 0.4);
+        }
+
+        /* Enhanced Toast Styles */
+        .toast {
+            backdrop-filter: blur(10px);
+        }
+
+        /* Enhanced Form Labels */
+        .form-group label {
+            font-weight: 500;
+            color: #2c3e50;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .form-group label i {
+            color: var(--primary-color);
+        }
+    </style>
 </head>
 
 <body>
-    <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <!-- Modern Navigation -->
+    <nav class="navbar navbar-expand-lg main-navbar">
         <div class="container">
-            <a class="navbar-brand" href="index.html">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="assets/img/fav/favarite icon.png" alt="Logo" class="nav-logo me-2">
                 <span class="brand-text">Proud Zanzibar Tours</span>
             </a>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive"
-                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
+            
+            <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="toggler-icon top-bar"></span>
+                <span class="toggler-icon middle-bar"></span>
+                <span class="toggler-icon bottom-bar"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ml-auto">
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
                         <a class="nav-link" href="index.html">Home</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#about">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#tours">Tours</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html#safaris">Safaris</a>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Tours</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="index.html#about">About</a></li>
+                            <li><a class="dropdown-item" href="index.html#tours">Tours</a></li>
+                            <li><a class="dropdown-item" href="index.html#safaris">Safaris</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="nearby-tours.html">Nearby Tours</a></li>
+                        </ul>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="index.html#testimonials">Testimonials</a>
@@ -57,29 +191,26 @@
                     <li class="nav-item">
                         <a class="nav-link" href="gallery.html">Gallery</a>
                     </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="price.html">Prices</a>
+                    </li>
                     <li class="nav-item active">
-                        <a class="nav-link" href="booking.html">Book a Tour
-                            <span class="sr-only">(current)</span>
-                        </a>
+                        <a class="nav-link" href="booking.html">Book Now</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="index.html#contact">Contact</a>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="languageDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                            <i class="fas fa-globe-africa mr-1"></i> <span id="current-language">EN</span>
-                        </a>
-                        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="languageDropdown">
-                            <a class="dropdown-item" href="#" onclick="changeLanguage('en')"><img src="https://flagcdn.com/w20/gb.png" class="mr-2" alt="English"> English</a>
-                            <a class="dropdown-item" href="#" onclick="changeLanguage('fr')"><img src="https://flagcdn.com/w20/fr.png" class="mr-2" alt="French"> Français</a>
-                            <a class="dropdown-item" href="#" onclick="changeLanguage('pl')"><img src="https://flagcdn.com/w20/pl.png" class="mr-2" alt="Polish"> Polski</a>
-                            <a class="dropdown-item" href="#" onclick="changeLanguage('sw')"><img src="https://flagcdn.com/w20/tz.png" class="mr-2" alt="Swahili"> Kiswahili</a>
-                        </div>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
+
+    <!-- Language Switcher Section -->
+    <div class="language-switcher-section">
+        <div class="container">
+            <div class="gtranslate_wrapper"></div>
+        </div>
+    </div>
 
     <!-- Page Header -->
     <header class="booking-header">
@@ -266,17 +397,6 @@
                                 </div>
                             </div>
 
-                                <div id="accommodationOptions" class="d-none">
-                                    <div class="form-group">
-                                        <label for="accommodationType">Preferred Accommodation Type</label>
-                                        <select class="form-control" id="accommodationType" name="accommodationType">
-                                            <option value="Budget">Budget</option>
-                                            <option value="Standard" selected>Standard</option>
-                                            <option value="Luxury">Luxury</option>
-                                        </select>
-                                    </div>
-                                </div>
-                                
                             <div class="form-group" data-aos="fade-up" data-aos-delay="400">
                                 <div class="custom-control custom-checkbox">
                                     <input type="checkbox" class="custom-control-input" id="termsCheck" required>
@@ -297,144 +417,192 @@
             </div>
         </div>
     </section>
+
     <!-- Booking Info Download Section -->
-<div class="container my-5">
-  <div class="row justify-content-center">
-    <div class="col-md-8">
-      <div class="card shadow rounded-4 border-0">
-        <div class="card-body text-center py-5">
-          <h4 class="card-title mb-3">Need Booking Information?</h4>
-          <p class="card-text mb-4">
-            Click below to download the booking information document directly.
-          </p>
-          <button onclick="startDownload()"
-                  class="btn btn-lg btn-primary px-4 shadow-sm">
-            📄 Download Booking Info
-          </button>
+    <div class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="card shadow rounded-4 border-0">
+                    <div class="card-body text-center py-5">
+                        <h4 class="card-title mb-3">Need Booking Information?</h4>
+                        <p class="card-text mb-4">
+                            Click below to view and download our comprehensive booking guide from Google Drive.
+                        </p>
+                        <button onclick="startDownload()" class="btn btn-lg btn-primary px-4 shadow-sm">
+                            <i class="fab fa-google-drive me-2"></i>View Booking Guide
+                        </button>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
     </div>
-  </div>
-</div>
 
-<!-- Toast Message -->
-<div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1100;">
-  <div id="downloadToast" class="toast align-items-center text-white bg-success border-0" role="alert">
-    <div class="d-flex">
-      <div class="toast-body">
-        ✅ Your download begins soon!<br>Thank you for booking with us.
-      </div>
-      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    <!-- Toast Message -->
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1100;">
+        <div id="downloadToast" class="toast align-items-center text-white bg-success border-0" role="alert">
+            <div class="d-flex">
+                <div class="toast-body">
+                    ✅ Opening booking guide in new tab!<br>Thank you for your interest.
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+            </div>
+        </div>
     </div>
-  </div>
-</div>
 
-
-
-  <!-- Footer -->
-    <footer class="py-5 bg-dark text-white">
+    <!-- Footer -->
+    <footer class="footer py-5">
         <div class="container">
             <div class="row">
                 <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
                     <h4 class="footer-title">Proud Zanzibar Tours</h4>
                     <p>Providing unforgettable experiences in Zanzibar and Tanzania since 2010.</p>
                     <div class="social-icons">
-                        <a href="https://www.facebook.com/zansuletourandsafaris" target="_blank"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://www.instagram.com/selengofm" target="_blank"><i class="fab fa-instagram"></i></a>
-                        <a href="https://wa.me/255772408250" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.facebook.com/zansuletourandsafaris" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/selengofm" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/255772408250" target="_blank" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
                     <h5 class="footer-title">Quick Links</h5>
                     <ul class="footer-links">
-                        <li><a href="#">Home</a></li>
-                        <li><a href="https://resume-woad-three.vercel.app/">About Developer</a></li>
-                        <li><a href="#tours">Zanzibar Tours</a></li>
-                        <li><a href="#safaris">Tanzania Safaris</a></li>
-                        <li><a href="gallery.html">Gallery</a></li>
-                        <li><a href="booking.html">Book a Tour</a></li>
-                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="index.html"><i class="fas fa-home"></i>Home</a></li>
+                        <li><a href="https://resume-woad-three.vercel.app/"><i class="fas fa-user"></i>About Developer</a></li>
+                        <li><a href="index.html#tours"><i class="fas fa-umbrella-beach"></i>Zanzibar Tours</a></li>
+                        <li><a href="index.html#safaris"><i class="fas fa-hippo"></i>Tanzania Safaris</a></li>
+                        <li><a href="gallery.html"><i class="fas fa-images"></i>Gallery</a></li>
+                        <li><a href="booking.html"><i class="fas fa-calendar-check"></i>Book a Tour</a></li>
+                        <li><a href="index.html#contact"><i class="fas fa-envelope"></i>Contact Us</a></li>
                     </ul>
                 </div>
                 <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
                     <h5 class="footer-title">Contact Us</h5>
                     <ul class="footer-links">
-                        <li><i class="fas fa-envelope mr-2"></i><a href="mailto:selemansefm8080@gmail.com">selemansefm8080@gmail.com</a></li>
-                        <li><i class="fab fa-facebook-f mr-2"></i><a href="https://www.facebook.com/zansuletourandsafaris" target="_blank">zansule tour & safaris</a></li>
-                        <li><i class="fas fa-phone mr-2"></i><a href="tel:+255772408250">0772408250</a> / <a href="tel:+255782064800">0782064800</a></li>
-                        <li><i class="fab fa-whatsapp mr-2"></i><a href="https://wa.me/255772408250" target="_blank">WhatsApp Chat</a></li>
-                        <li><i class="fab fa-instagram mr-2"></i><a href="https://www.instagram.com/selengofm" target="_blank">@selengofm</a></li>
-                        <li><i class="fas fa-map-marker-alt mr-2"></i>Stone Town, Zanzibar, Tanzania</li>
+                        <li>
+                            <a href="mailto:selemansefm8080@gmail.com">
+                                <i class="fas fa-envelope"></i>selemansefm8080@gmail.com
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.facebook.com/zansuletourandsafaris" target="_blank">
+                                <i class="fab fa-facebook-f"></i>zansule tour & safaris
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tel:+255772408250">
+                                <i class="fas fa-phone"></i>0772408250 / 0787206480
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/255772408250" target="_blank">
+                                <i class="fab fa-whatsapp"></i>WhatsApp Chat
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/selengofm" target="_blank">
+                                <i class="fab fa-instagram"></i>@selengofm
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="no-transform">
+                                <i class="fas fa-map-marker-alt"></i>Stone Town, Zanzibar, Tanzania
+                            </a>
+                        </li>
                     </ul>
                 </div>
             </div>
-            <hr class="my-4 bg-light opacity-25">
-          <div class="text-center">
-    <p class="mb-0">
-        Designed by 
-        <a href="mailto:kimumilangali@gmail.com">Milangali Kimu</a>
-    </p>
-    <p class="mb-0">&copy; 2025 Proud Zanzibar Tours. All rights reserved.</p>
-</div>
-
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-2">
+                    Designed by 
+                    <a href="mailto:kimumilangali@gmail.com">Milangali Kimu</a>
+                </p>
+                <p class="mb-0">&copy; 2025 Proud Zanzibar Tours. All rights reserved.</p>
+            </div>
         </div>
     </footer>
 
-
     <!-- Back to Top Button -->
-    <div id="back-to-top">
+    <button id="back-to-top" class="back-to-top" aria-label="Back to Top">
         <i class="fas fa-arrow-up"></i>
-    </div>
+    </button>
 
-    <!-- Fixed WhatsApp Button -->
-    <a href="https://wa.me/255772408250" class="whatsapp-float" target="_blank">
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/255772408250" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
         <i class="fab fa-whatsapp"></i>
         <span class="whatsapp-text">Chat with us</span>
     </a>
 
-    <!-- Bootstrap core JavaScript -->
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-    <!-- Flatpickr Date Picker -->
+    <!-- Mobile Bottom Navigation -->
+    <div class="mobile-bottom-nav">
+        <a href="index.html" class="mobile-nav-item">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="index.html#tours" class="mobile-nav-item">
+            <i class="fas fa-umbrella-beach"></i>
+            <span>Tours</span>
+        </a>
+        <a href="nearby-tours.html" class="mobile-nav-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Nearby</span>
+        </a>
+        <a href="booking.html" class="mobile-nav-item active">
+            <i class="fas fa-calendar-check"></i>
+            <span>Book</span>
+        </a>
+        <a href="index.html#contact" class="mobile-nav-item">
+            <i class="fas fa-envelope"></i>
+            <span>Contact</span>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
-    <!-- AOS Animation Library -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <!-- Custom JavaScript -->
     <script src="script.js"></script>
     <script src="booking.js"></script>
+
+    <!-- Initialize AOS -->
     <script>
-        // Initialize AOS animation library
         AOS.init({
             duration: 800,
             easing: 'ease-in-out',
-            once: true
+            once: true,
+            mirror: false
         });
     </script>
-    <!-- Toast Script -->
-<script>
-    function startDownload() {
-  // Show the toast message
-  const toastEl = document.getElementById('downloadToast');
-  const toast = new bootstrap.Toast(toastEl);
-  toast.show();
 
-  // Trigger the download after a short delay
-  setTimeout(() => {
-    const link = document.createElement('a');
-    link.href = "https://drive.google.com/drive/folders/1iwYmJteUnch_UVFLprFyeKK3GwDOgHZ2?usp=drive_link";  // New direct download link
-    link.download = "booking-info.pdf";  // Optional: give file a name (adjust if necessary)
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-  }, 1000); // Delay to let user see the message
-}
-
-</script>
-
-<div class="gtranslate_wrapper"></div>
-<script>window.gtranslateSettings = {"default_language":"en","languages":["en","fr","it","es"],"wrapper_selector":".gtranslate_wrapper"}</script>
-<script src="https://cdn.gtranslate.net/widgets/latest/float.js" defer></script>
+    <!-- GTranslate Settings -->
+    <script>
+        window.gtranslateSettings = {
+            "default_language": "en",
+            "languages": ["en", "sw", "fr", "it", "es", "de", "nl", "pt", "ru", "ar"],
+            "wrapper_selector": ".gtranslate_wrapper",
+            "flag_size": 24,
+            "flag_style": "3d",
+            "float_switcher_open_direction": "bottom",
+            "switcher_horizontal_position": "right",
+            "switcher_vertical_position": "top",
+            "switcher_text_color": "#f5c039",
+            "switcher_arrow_color": "#f5c039",
+            "switcher_border_color": "#f5c039",
+            "switcher_background_color": "rgba(29, 28, 59, 0.98)",
+            "switcher_background_shadow_color": "rgba(29, 28, 59, 0.98)",
+            "switcher_background_hover_color": "#2f2e5a",
+            "dropdown_text_color": "#f5c039",
+            "dropdown_hover_color": "#2f2e5a",
+            "dropdown_background_color": "rgba(29, 28, 59, 0.98)"
+        };
+    </script>
+    <script src="https://cdn.gtranslate.net/widgets/latest/float.js" defer></script>
 </body>
 
 </html>
