@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery - Proud Zanzibar Tours</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- GLightbox CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+     <link rel="icon" href="assets/img/fav/favarite icon.png" type="image/png">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallery.css">
+    
+    
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5805028999017949"
+     crossorigin="anonymous"></script>
+
+    <!-- Custom Language Switcher Styles -->
+    <style>
+        /* Language Switcher Styles */
+        .gtranslate_wrapper {
+            position: fixed !important;
+            right: 20px !important;
+            top: 100px !important;
+            z-index: 999;
+            background: rgba(29, 28, 59, 0.95);
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .gt_float_switcher {
+            opacity: 0.9;
+            transition: all 0.3s ease !important;
+            border-radius: 10px !important;
+            overflow: hidden;
+        }
+
+        .gt_float_switcher:hover {
+            opacity: 1;
+            transform: translateY(-2px);
+        }
+
+        .gt_float_switcher img {
+            width: 24px !important;
+            height: 24px !important;
+            border-radius: 50% !important;
+            margin: 2px !important;
+            transition: transform 0.3s ease !important;
+        }
+
+        .gt_float_switcher img:hover {
+            transform: scale(1.1);
+        }
+
+        .gt_selected {
+            background: rgba(245, 192, 57, 0.2) !important;
+        }
+
+        @media (max-width: 768px) {
+            .gtranslate_wrapper {
+                top: auto !important;
+                bottom: 80px !important;
+                right: 10px !important;
+            }
+        }
+    </style>
+
+    <!-- GTranslate Settings -->
+    <script>
+        window.gtranslateSettings = {
+            "default_language": "en",
+            "languages": ["en", "sw", "fr", "it", "es", "de", "nl", "pt", "ru", "ar"],
+            "wrapper_selector": ".gtranslate_wrapper",
+            "flag_size": 24,
+            "flag_style": "3d",
+            "float_switcher_open_direction": "bottom",
+            "switcher_horizontal_position": "right",
+            "switcher_vertical_position": "top",
+            "switcher_text_color": "#f5c039",
+            "switcher_arrow_color": "#f5c039",
+            "switcher_border_color": "#1d1c3b",
+            "switcher_background_color": "#1d1c3b",
+            "switcher_background_shadow_color": "#1d1c3b",
+            "switcher_background_hover_color": "#2f2e5a",
+            "dropdown_text_color": "#f5c039",
+            "dropdown_hover_color": "#2f2e5a",
+            "dropdown_background_color": "#1d1c3b"
+        };
+    </script>
+    <script src="https://cdn.gtranslate.net/widgets/latest/float.js" defer></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="brand-text">Proud Zanzibar Tours </span>
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive"
+                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#services">Tours</a>
+                    </li>
+                    <li class="nav-item active">
+                        <a class="nav-link" href="gallery.html">Gallery
+                            <span class="sr-only">(current)</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="booking.html">Book a Tour</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Gallery Header -->
+    <header class="gallery-header">
+        <div class="container text-center">
+            <h1 data-aos="fade-up" data-aos-delay="100">Zanzibar Photo Gallery</h1>
+            <p data-aos="fade-up" data-aos-delay="200">Explore the beauty of Zanzibar through our collection of stunning images</p>
+        </div>
+    </header>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section py-5">
+        <div class="container">
+            <!-- Gallery Filter Buttons -->
+            <div class="gallery-filter text-center mb-5" data-aos="fade-up">
+                <button class="btn btn-filter active" data-filter="all">All</button>
+                <button class="btn btn-filter" data-filter="beaches">Beaches</button>
+                <button class="btn btn-filter" data-filter="wildlife">Wildlife</button>
+                <button class="btn btn-filter" data-filter="culture">Culture</button>
+                <button class="btn btn-filter" data-filter="tours">Tours</button>
+                <button class="btn btn-filter" data-filter="food">Food</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" data-aos="fade-up">
+                <!-- Beaches -->
+                <div class="gallery-item beaches" data-aos="fade-up" data-aos-delay="100">
+                    <a href="https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80" class="glightbox" data-gallery="gallery1" data-glightbox="title: Nungwi Beach; description: Crystal clear waters of Nungwi Beach in northern Zanzibar">
+                        <img src="assets/img/tour/nungwi beach.jpg" alt="Nungwi Beach" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h5>Nungwi Beach</h5>
+                                <span>Beaches</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="gallery-item beaches" data-aos="fade-up" data-aos-delay="200">
+                    <a href="https://images.unsplash.com/photo-1586500036065-8395b760a4b7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80" class="glightbox" data-gallery="gallery1" data-glightbox="title: Paje Beach; description: White sands of Paje Beach on the east coast">
+                        <img src="assets/img/tour/paje beach.jpeg" alt="Paje Beach" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h5>Paje Beach</h5>
+                                <span>Beaches</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="gallery-item beaches" data-aos="fade-up" data-aos-delay="300">
+                    <a href="https://images.unsplash.com/photo-1512100356356-de1b84283e18?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80" class="glightbox" data-gallery="gallery1" data-glightbox="title: Kendwa Beach; description: Sunset at Kendwa Beach, famous for its stunning sunsets">
+                        <img src="assets/img/tour/kendwa beach.jpg" alt="Kendwa Beach" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h5>Kendwa Beach</h5>
+                                <span>Beaches</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Wildlife -->
+                <div class="gallery-item wildlife" data-aos="fade-up" data-aos-delay="100">
+                    <a href="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80" class="glightbox" data-gallery="gallery1" data-glightbox="title: Giant Tortoises; description: Giant tortoises at Prison Island, some over 100 years old">
+                        <img src="assets/img/tour/0x0-giant-tortoises-draw-visitors-to-changuu-island-near-tanzanias-zanzibar-1535447236976.jpg" alt="Giant Tortoises" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h5>Giant Tortoises</h5>
+                                <span>Wildlife</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="gallery-item wildlife" data-aos="fade-up" data-aos-delay="200">
+                    <a href="https://images.unsplash.com/photo-1591125665138-28b7d29b8d55?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80" class="glightbox" data-gallery="gallery1" data-glightbox="title: Red Colobus Monkeys; description: Endangered Red Colobus Monkeys in Jozani Forest">
+                        <img src="assets/img/tour/monkeys.jpg" alt="Red Colobus Monkeys" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h5>Endangered red colubus monkeys </h5>
+                                <span>Wildlife</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="gallery-item wildlife" data-aos="fade-up" data-aos-delay="300">
+                    <a href="https://images.unsplash.com/photo-1516426122078-c23e76319801?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80" class="glightbox" data-gallery="gallery1" data-glightbox="title: Dolphins; description: Wild dolphins near Kizimkazi village">
+                        <img src="assets/img/tour/dolphins.jpeg" alt="Dolphins" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h5>friendly Dolphins</h5>
+                                <span>Wildlife</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Culture -->
+                <div class="gallery-item culture" data-aos="fade-up" data-aos-delay="100">
+                    <a href="https://images.unsplash.com/photo-1489493585363-d69421e0edd3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80" class="glightbox" data-gallery="gallery1" data-glightbox="title: Stone Town Architecture; description: Historic buildings in UNESCO World Heritage Site Stone Town">
+                        <img src="assets/img/tour/Stone_Town_01.jpg" alt="Stone Town Architecture" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h5>Stone Town Architecture</h5>
+                                <span>Culture</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="gallery-item culture" data-aos="fade-up" data-aos-delay="200">
+                    <a href="https://images.unsplash.com/photo-1580323956656-26bbb1206e34?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80" class="glightbox" data-gallery="gallery1" data-glightbox="title: Traditional Dhow; description: Traditional wooden sailing vessels used by local fishermen">
+                        <img src="assets/img/tour/dhows.jpg">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h5>Traditional Dhow</h5>
+                                <span>Culture</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="gallery-item culture" data-aos="fade-up" data-aos-delay="300">
+                    <a href="https://images.unsplash.com/photo-1504221507732-5246c045949b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80" class="glightbox" data-gallery="gallery1" data-glightbox="title: Local Market; description: Colorful local market in Stone Town">
+                        <img src="assets/img/tour/local-market-in-stone-town-zanzibar-tanzania-W589GM.jpg" alt="Local Market" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h5>Local Market</h5>
+                                <span>Culture</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Tours -->
+                <div class="gallery-item tours" data-aos="fade-up" data-aos-delay="100">
+                    <a href="https://images.unsplash.com/photo-1589664810433-136a8ae7c0d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80" class="glightbox" data-gallery="gallery1" data-glightbox="title: Safari Blue; description: Snorkeling during the popular Safari Blue tour">
+                        <img src="assets/img/tour/safari_blue_in_zanzibar.jpg">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h5>Safari Blue</h5>
+                                <span>Tours</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="gallery-item tours" data-aos="fade-up" data-aos-delay="200">
+                    <a href="https://images.unsplash.com/photo-1523805009345-7448845a9e53?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80" class="glightbox" data-gallery="gallery1" data-glightbox="title: Spice Tour; description: Exploring the spice plantations of Zanzibar">
+                        <img src="assets/img/tour/spices_zanzibar.jpg" alt="Spice Tour" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h5>Spice Tour</h5>
+                                <span>Tours</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="gallery-item tours" data-aos="fade-up" data-aos-delay="300">
+                    <a href="https://images.unsplash.com/photo-1516260268631-6a7d56f679e4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80" class="glightbox" data-gallery="gallery1" data-glightbox="title: Serengeti Safari; description: Wildlife safari in Tanzania's famous Serengeti National Park">
+                        <img src="assets/img/safari/serengeti_baloon.jpg" alt="Serengeti Safari" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h5>Serengeti Safari</h5>
+                                <span>Tours</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Food -->
+                <div class="gallery-item food" data-aos="fade-up" data-aos-delay="100">
+                    <a href="https://images.unsplash.com/photo-1567982047351-76b6f93e38ee?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80" class="glightbox" data-gallery="gallery1" data-glightbox="title: Seafood Feast; description: Fresh seafood prepared during Safari Blue tour">
+                        <img src="assets/img/tour/sea food_zanzibar.jpg" alt="Seafood Feast" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h5>Seafood Feast</h5>
+                                <span>Food</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="gallery-item food" data-aos="fade-up" data-aos-delay="200">
+                    <a href="https://images.unsplash.com/photo-1467003909585-2f8a72700288?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80" class="glightbox" data-gallery="gallery1" data-glightbox="title: Spices; description: Colorful spices from Zanzibar, the Spice Island">
+                        <img src="assets/img/tour/spices.jpg" alt="Spices" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h5>Spices</h5>
+                                <span>Food</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="gallery-item food" data-aos="fade-up" data-aos-delay="300">
+                    <a href="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80" class="glightbox" data-gallery="gallery1" data-glightbox="title: Local Cuisine; description: Traditional Zanzibari dishes with local flavors">
+                        <img src="assets/img/tour/urojo.jpg" alt="Local Cuisine" class="img-fluid">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h5>Local Cuisine (urojo)</h5>
+                                <span>Food</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="text-center mt-5" data-aos="fade-up">
+                <button id="load-more" class="btn btn-primary btn-lg">Load More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section py-5 bg-light">
+        <div class="container text-center" data-aos="fade-up">
+            <h2>Ready to Experience Zanzibar?</h2>
+            <p class="lead mb-4">Book your tour now and create your own unforgettable memories</p>
+            <a href="booking.html" class="btn btn-primary btn-lg">Book a Tour</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Contact Us</h2>
+            <div class="row">
+                <div class="col-lg-5" data-aos="fade-right" data-aos-delay="100">
+                    <div class="contact-info p-4 bg-white rounded shadow-sm">
+                        <h3 class="mb-4">Get In Touch</h3>
+                        <div class="contact-item">
+                            <div class="icon-box">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h5>Address</h5>
+                                <p>Stone Town, Zanzibar, Tanzania</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-box">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h5>Phone & WhatsApp</h5>
+                                <p><a href="tel:+255772408250">0772408250</a> / <a href="tel:+255774710992">0774710992</a></p>
+                            <div class="mt-2">
+                                <a href="https://wa.me/255772408250" class="btn btn-success btn-sm" target="_blank">
+                                    <i class="fab fa-whatsapp mr-1"></i> Chat on WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-box">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h5>Email</h5>
+                                <p><a href="mailto:info@proudzanzibartours.com">info@proudzanzibartours.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left" data-aos-delay="200">
+                    <div class="contact-form p-4 bg-white rounded shadow-sm">
+                        <h3 class="mb-4">Send Us a Message</h3>
+                        <form id="galleryContactForm" action="https://formspree.io/f/xwpoozjq" method="POST">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="galleryName">Your Name*</label>
+                                        <input type="text" class="form-control" id="galleryName" name="name" placeholder="Enter your name" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="galleryEmail">Your Email*</label>
+                                        <input type="email" class="form-control" id="galleryEmail" name="email" placeholder="Enter your email" required>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="gallerySubject">Subject</label>
+                                <input type="text" class="form-control" id="gallerySubject" name="subject" placeholder="Enter subject">
+                            </div>
+                            <div class="form-group">
+                                <label for="galleryMessage">Your Message*</label>
+                                <textarea class="form-control" id="galleryMessage" name="message" rows="5" placeholder="Enter your message" required></textarea>
+                            </div>
+                            <input type="hidden" name="_subject" value="Gallery Page Contact Form Submission">
+                            <input type="hidden" name="_replyto" value="kimumilangali@gmail.com">
+                            <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> 
+
+     <!-- Footer -->
+    <footer class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+                    <h4 class="footer-title">Proud Zanzibar Tours</h4>
+                    <p>Providing unforgettable experiences in Zanzibar and Tanzania since 2010.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/zansuletourandsafaris" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/selengofm" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/255772408250" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="https://resume-woad-three.vercel.app/">About Developer</a></li>
+                        <li><a href="#tours">Zanzibar Tours</a></li>
+                        <li><a href="#safaris">Tanzania Safaris</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="booking.html">Book a Tour</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+                    <h5 class="footer-title">Contact Us</h5>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope mr-2"></i><a href="mailto:info@proudzanzibartours.com">info@proudzanzibartours.com</a></li>
+                        <li><i class="fab fa-facebook-f mr-2"></i><a href="https://www.facebook.com/zansuletourandsafaris" target="_blank">zansule tour & safaris</a></li>
+                        <li><i class="fas fa-phone mr-2"></i><a href="tel:+255772408250">0772408250</a> / <a href="tel:+255782064800">0774710992</a></li>
+                        <li><i class="fab fa-whatsapp mr-2"></i><a href="https://wa.me/255772408250" target="_blank">WhatsApp Chat</a></li>
+                          <li>
+                            <a href="https://www.instagram.com/proudzanzibartourstz" target="_blank">
+                                <i class="fab fa-instagram"></i>@proudzanzibartourstz
+                            </a>
+                        </li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>Stone Town, Zanzibar, Tanzania</li>
+                        
+                             <li><a href="privacy policy.html"><i class="fas fa-envelope"></i>Terms of Use and Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-light opacity-25">
+          <div class="text-center">
+    <p class="mb-0">
+        Designed by 
+        <a href="mailto:kimumilangali@gmail.com">Milangali Kimu</a>
+    </p>
+    <p class="mb-0">&copy; 2025 Proud Zanzibar Tours. All rights reserved.</p>
+</div>
+
+        </div>
+    </footer>
+
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/255772408250" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-text">Chat with us</span>
+    </a>
+
+    <!-- Mobile Bottom Navigation -->
+    <div class="mobile-bottom-nav">
+        <a href="index.html" class="mobile-nav-item">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="index.html#tours" class="mobile-nav-item">
+            <i class="fas fa-umbrella-beach"></i>
+            <span>Tours</span>
+        </a>
+        <a href="gallery.html" class="mobile-nav-item active">
+            <i class="fas fa-images"></i>
+            <span>Gallery</span>
+        </a>
+        <a href="booking.html" class="mobile-nav-item">
+            <i class="fas fa-calendar-check"></i>
+            <span>Book</span>
+        </a>
+        <a href="index.html#contact" class="mobile-nav-item">
+            <i class="fas fa-envelope"></i>
+            <span>Contact</span>
+        </a>
+    </div>
+
+    <!-- Bootstrap core JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <!-- GLightbox JS -->
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+    <script src="gallery.js"></script>
+    <script>
+        // Initialize AOS animation library
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+    </script>
+
+</body>
+
+</html>
