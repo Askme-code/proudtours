@@ -176,6 +176,7 @@ document.addEventListener("DOMContentLoaded", () => {
         slideInterval = setInterval(nextSlide, 5000);
       });
     });
+<<<<<<< HEAD
   }// Tour Modal
 const $ = window.jQuery;
 
@@ -536,6 +537,71 @@ function setTourDetails(modal, highlights, description, inclusions) {
       modal.find("#modalTourDescription").text("Please select a valid tour.");
   }
 });
+=======
+  }
+
+  // Tour Modal
+  const $ = window.jQuery; // Declare $ as jQuery
+  $("#tourModal").on("show.bs.modal", function (event) {
+    const button = $(event.relatedTarget);
+    const tourName = button.data("tour");
+    const modal = $(this);
+
+    // Get the image from the tour card that triggered the modal
+    const tourCard = button.closest('.tour-card');
+    const cardImage = tourCard.find('img').attr('src');
+
+    // Set tour details based on the selected tour
+    modal.find("#modalTourTitle").text(tourName);
+    modal.find("#modalTourImg").attr("src", cardImage);
+
+    // Set tour details
+    switch (tourName) {
+      case "Stone Town Tour":
+        setTourDetails(
+          modal,
+          [
+            "UNESCO World Heritage site tour",
+            "Visit historical sites like the Old Fort",
+            "Explore local markets",
+            "Visit the former Slave Market",
+            "See the birthplace of Freddie Mercury",
+          ],
+          "Explore the historical and cultural heart of Zanzibar with our guided Stone Town tour. Walk through narrow alleys, visit historical buildings, and learn about the island's rich history including its past as a major trading hub and the dark history of the slave trade.",
+          [
+            "Professional English-speaking guide",
+            "Bottled water",
+            "Entrance fees to historical sites",
+            "Hotel pickup and drop-off (Stone Town area) (not included in the price, read more on price page)",
+          ]
+        );
+        break;
+      case "Safari Blue":
+        setTourDetails(
+          modal,
+          [
+            "Sail on a traditional dhow",
+            "Snorkeling in coral reefs",
+            "Swim in crystal clear waters",
+            "Delicious seafood BBQ lunch",
+            "Visit Kwale Island",
+          ],
+          "Safari Blue is the ultimate sea adventure in Zanzibar. Sail on a traditional dhow to pristine snorkeling spots where you can explore vibrant coral reefs and marine life. Enjoy a delicious seafood BBQ lunch on a beautiful sandbank and relax on the stunning beaches of Kwale Island.",
+          [
+            "Professional guides",
+            "Snorkeling equipment",
+            "Seafood BBQ lunch",
+            "Fresh tropical fruits",
+            "Soft drinks and water",
+            "Hotel pickup and drop-off (not included in the price, read more on price page)",
+          ]
+        );
+        break;
+      // ... continue with other cases, but remove the tourImage assignments since we're using the card images
+      // Continue with all other tour cases, removing the tourImage assignments
+    }
+  });
+>>>>>>> fff214adc799c92e54c3ff46b0cdfe8f80b83d14
 
   function setTourDetails(modal, highlights, description, includes) {
     // Set highlights
@@ -1268,6 +1334,7 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         });
     });
+<<<<<<< HEAD
 })
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -1292,3 +1359,6 @@ document.addEventListener('DOMContentLoaded', () => {
   }, 5000);
 });
 
+=======
+});
+>>>>>>> fff214adc799c92e54c3ff46b0cdfe8f80b83d14
